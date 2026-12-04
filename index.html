@@ -1,0 +1,290 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>PinkRoseBear Blind Box Collection</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap');
+body{margin:0;font-family:'Baloo 2','Nunito','Segoe UI',sans-serif;color:#b8336d;min-height:100vh;
+  background:radial-gradient(circle at 50% 0,rgba(255,255,255,.7),transparent 60%),repeating-conic-gradient(#ffe6f0 0 25%,#fbd9ea 0 50%) 0 0/56px 56px}
+header{text-align:center;padding:30px 10px 10px}
+.pill{display:inline-block;background:#fff;border:3px solid #ffb3cc;border-radius:999px;padding:0 18px;font-weight:800;font-size:18px;color:#d04a83}
+h1{margin:6px 0 0;font-size:58px;line-height:1;font-weight:800;color:#e24f8c;text-shadow:3px 3px 0 #fff,-3px -3px 0 #fff,3px -3px 0 #fff,-3px 3px 0 #fff,0 8px 18px rgba(214,90,140,.35)}
+h1 span{color:#7a2f4f}
+.ribbon{display:inline-block;margin-top:10px;background:linear-gradient(#ff8fb6,#f06b9d);color:#fff;font-weight:800;letter-spacing:4px;padding:2px 30px;border-radius:8px;border:3px solid #fff;box-shadow:0 4px 12px rgba(214,90,140,.3)}
+.odds{margin:14px auto 0;font-weight:700;font-size:15px;color:#c4467a}
+.odds b{display:inline-block;color:#fff;border-radius:999px;padding:0 10px;margin:0 3px}
+.col{text-align:center;margin:40px 0 0}.col span{display:inline-block;background:#fff;border:3px solid #ffb3cc;border-radius:999px;padding:2px 26px;font-size:26px;font-weight:800;color:#d04a83;box-shadow:0 4px 12px rgba(214,90,140,.2)}
+.watch{display:inline-block;margin-top:14px;background:#fff;color:#d04a83;font-weight:800;text-decoration:none;border:3px solid #ff9cc0;border-radius:999px;padding:6px 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,210px);justify-content:center;gap:52px 20px;padding:50px 24px 10px}
+.prb-tag{position:relative;width:210px;padding:34px 10px 26px;border-radius:30px 30px 24px 24px;text-align:center;
+  background:radial-gradient(circle at 20% 15%,rgba(255,255,255,.9) 0 2px,transparent 3px) 0 0/26px 26px,linear-gradient(170deg,var(--c1),var(--c2));
+  border:3px solid #fff;box-shadow:0 0 0 2.5px var(--edge),0 10px 22px rgba(214,90,140,.22);font-family:'Baloo 2','Nunito','Segoe UI',sans-serif;box-sizing:border-box}
+.prb-tag::before{content:'';position:absolute;left:50%;top:10px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 3px #e8b84a,0 0 0 2px #fff}
+.prb-tag::after{content:'';position:absolute;left:8px;right:8px;bottom:6px;height:12px;
+  background:radial-gradient(circle at 50% 0,#fff 0 5.5px,transparent 6px) 0 0/14px 12px repeat-x;opacity:.95}
+.prb-tag .charm{position:absolute;left:50%;top:-34px;width:30px;margin-left:-15px}
+.prb-tag .bearwrap{margin:0 auto -4px;filter:drop-shadow(0 6px 8px rgba(190,80,130,.18))}
+.prb-tag .nm{display:inline-block;background:#fff;border-radius:999px;padding:1px 12px 2px;font-weight:800;font-size:15px;line-height:1.25;color:#c4467a;box-shadow:0 2px 0 rgba(214,90,140,.18);max-width:186px}
+.prb-tag .num{font-size:11px;font-weight:800;color:#c4467a;opacity:.6;margin-top:3px}
+.prb-tag .rar{position:absolute;top:12px;right:12px;font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#fff;background:var(--tier);border-radius:999px;padding:0 8px;text-shadow:0 1px 2px rgba(0,0,0,.3);border:2px solid #fff}
+.prb-tag .hearts{color:#ff7fa8;font-size:12px;letter-spacing:2px;margin-top:2px}
+
+</style></head><body>
+<header><div class="pill">♥ PinkRoseBear ♥</div><h1>PinkRoseBear<br><span>Blind Box</span></h1><div class="ribbon">✦ COLLECTION ✦</div>
+<div class="odds" id="odds"></div></header>
+<div class="grid" id="g"></div>
+<script>/* ===== PinkRoseBear: 120 plush blind-box bears ===== */
+const PRB_THEMES = [
+  // Common (6 x 10 = 60)
+  { key: 'rose',     name: 'Rose',      tier: 'common', fur: '#ffc8da', fur2: '#f7a6c2', line: '#e58aab', inner: '#ffe0eb', muzzle: '#fff4f8', bow: '#ff7eaa', card: ['#ffe3ee', '#ffc9dc'] },
+  { key: 'blush',    name: 'Blush',     tier: 'common', fur: '#ffdbe6', fur2: '#ffbccf', line: '#eda0b6', inner: '#ffe6ee', muzzle: '#fff7fa', bow: '#ff92b4', card: ['#fff0f5', '#ffd6e4'] },
+  { key: 'cream',    name: 'Cream',     tier: 'common', fur: '#fff1de', fur2: '#f4dcbd', line: '#dfba90', inner: '#ffdbe4', muzzle: '#fffaf3', bow: '#d9718c', card: ['#fff6e8', '#ffe6c9'] },
+  { key: 'lavender', name: 'Lavender',  tier: 'common', fur: '#e6d8ff', fur2: '#cbb6f5', line: '#ab90e0', inner: '#f5edff', muzzle: '#fbf8ff', bow: '#b48cf2', card: ['#f2eaff', '#ddccff'] },
+  { key: 'berry',    name: 'Berry',     tier: 'common', fur: '#ffbfca', fur2: '#ff94a9', line: '#e6738d', inner: '#ffe4ea', muzzle: '#fff5f7', bow: '#ff5d7c', card: ['#ffe9ee', '#ffcbd6'] },
+  { key: 'honey',    name: 'Honey',     tier: 'common', fur: '#ffe7b5', fur2: '#f7cd86', line: '#dca85a', inner: '#ffe2e2', muzzle: '#fff8e8', bow: '#ff9bbb', card: ['#fff6dc', '#ffe6ad'] },
+  // Rare (3 x 10 = 30)
+  { key: 'peach',    name: 'Peach',     tier: 'rare',   fur: '#ffd9c7', fur2: '#ffbaa0', line: '#ea957e', inner: '#ffe8de', muzzle: '#fff7f2', bow: '#ff8f86', card: ['#fff0e8', '#ffd6c4'] },
+  { key: 'mint',     name: 'Minty',     tier: 'rare',   fur: '#d8f6ea', fur2: '#b2e8d4', line: '#86c9b0', inner: '#ffe0ea', muzzle: '#f6fffb', bow: '#ff9bbb', card: ['#ecfff7', '#c9f1e2'] },
+  { key: 'cocoa',    name: 'Cocoa',     tier: 'rare',   fur: '#dcb9a2', fur2: '#c49a80', line: '#a3745a', inner: '#f3cdbd', muzzle: '#fcebe0', bow: '#ff8fb0', card: ['#f8e8dd', '#e9cbb6'] },
+  // Epic (2 x 10 = 20)
+  { key: 'starry',   name: 'Starry',    tier: 'epic',   fur: '#d3d6ff', fur2: '#adb2f6', line: '#8e93e2', inner: '#eef0ff', muzzle: '#f8f8ff', bow: '#ffcf5c', card: ['#ecebff', '#cfd0ff'], sparkle: true },
+  { key: 'rosegold', name: 'Rose Gold', tier: 'epic',   fur: '#fad8ca', fur2: '#ebb19c', line: '#cc8d77', inner: '#ffe6dc', muzzle: '#fff6f1', bow: '#e8a33d', card: ['#fff0e8', '#f3cbb9'], shine: true },
+  // Legendary (1 x 10 = 10)
+  { key: 'starlight',name: 'Starlight', tier: 'legendary', fur: '#ffc4e3', fur2: '#c3b0ff', line: '#a98ae0', inner: '#fff0fa', muzzle: '#ffffff', bow: '#ffcf5c', card: ['#fff0fb', '#e3d6ff'], rainbow: true, sparkle: true }
+];
+
+const PRB_ACCESSORIES = [
+  { key: 'roses',   name: 'Flower Crown' },
+  { key: 'bigbow',  name: 'Ribbon' },
+  { key: 'witch',   name: 'Witchy' },
+  { key: 'beret',   name: 'Teatime' },
+  { key: 'berry',   name: 'Strawberry' },
+  { key: 'stars',   name: 'Star Clip' },
+  { key: 'bouquet', name: 'Bouquet' },
+  { key: 'locket',  name: 'Locket' },
+  { key: 'angel',   name: 'Angel' },
+  { key: 'tiara',   name: 'Princess' }
+];
+
+const PRB_TIERS = {
+  common:    { label: 'Common',    color: '#ff8fb8', glow: 'rgba(255,143,184,.55)', weight: 70 },
+  rare:      { label: 'Rare',      color: '#7cb8ff', glow: 'rgba(124,184,255,.6)',  weight: 22 },
+  epic:      { label: 'Epic',      color: '#b787ff', glow: 'rgba(183,135,255,.7)',  weight: 7 },
+  legendary: { label: 'Legendary', color: '#f5bf2a', glow: 'rgba(255,210,63,.85)',  weight: 1 }
+};
+
+const PRB_EXPRESSIONS = ['wink', 'happy', 'sleepy', 'open', 'wink2', 'smile', 'shy'];
+
+/* Diamond's own bear art catalog (names + collections). Rarity by position in each collection of 12:
+   1-6 Common, 7-9 Rare, 10-11 Epic, 12 Legendary. */
+const PRB_CATALOG = [["Rose Crown Bear", "Classics"], ["Lavender Dream Bear", "Classics"], ["Cream Beret Tea Bear", "Classics"], ["Strawberry Berry Bear", "Classics"], ["Starry Night Bear", "Classics"], ["Blush Bouquet Bear", "Classics"], ["Honey Bee Bear", "Classics"], ["Boba Tea Bear", "Classics"], ["Mushroom Cottage Bear", "Classics"], ["Sailor Ribbon Bear", "Classics"], ["Sleepy Pajama Bear", "Classics"], ["Royal Princess Bear", "Classics"], ["Tulip Garden Bear", "Spring Garden"], ["Daisy Picnic Bear", "Spring Garden"], ["Cherry Blossom Bear", "Spring Garden"], ["Sunflower Bear", "Spring Garden"], ["Butterfly Bow Bear", "Spring Garden"], ["Rainy Day Umbrella Bear", "Spring Garden"], ["Bunny Hood Bear", "Spring Garden"], ["Clover Charm Bear", "Spring Garden"], ["Rose Tea Party Bear", "Spring Garden"], ["Gardener Bear", "Spring Garden"], ["Swan Ballet Bear", "Spring Garden"], ["Petal Fairy Bear", "Spring Garden"], ["Cupcake Bear", "Dessert Parade"], ["Macaron Bear", "Dessert Parade"], ["Donut Bear", "Dessert Parade"], ["Candy Bear", "Dessert Parade"], ["Chocolate Bear", "Dessert Parade"], ["Marshmallow Bear", "Dessert Parade"], ["Cotton Candy Bear", "Dessert Parade"], ["Sundae Bear", "Dessert Parade"], ["Lemon Tart Bear", "Dessert Parade"], ["Matcha Dessert Bear", "Dessert Parade"], ["Cookie Bear", "Dessert Parade"], ["Pudding Bear", "Dessert Parade"], ["Angel Bear", "Fantasy Dreams"], ["Moonlight Bear", "Fantasy Dreams"], ["Rainbow Bear", "Fantasy Dreams"], ["Cloud Bear", "Fantasy Dreams"], ["Crystal Bear", "Fantasy Dreams"], ["Mermaid Bear", "Fantasy Dreams"], ["Fairy Tale Bear", "Fantasy Dreams"], ["Unicorn Bear", "Fantasy Dreams"], ["Dragon Guardian Bear", "Fantasy Dreams"], ["Spellbook Mage Bear", "Fantasy Dreams"], ["Star Lantern Bear", "Fantasy Dreams"], ["Dream Castle Bear", "Fantasy Dreams"], ["Baker Bear", "Cozy Craft Shop"], ["Barista Bear", "Cozy Craft Shop"], ["Florist Bear", "Cozy Craft Shop"], ["Artist Bear", "Cozy Craft Shop"], ["Bookshop Bear", "Cozy Craft Shop"], ["Seamstress Bear", "Cozy Craft Shop"], ["Knitting Bear", "Cozy Craft Shop"], ["Music Box Bear", "Cozy Craft Shop"], ["Candle Maker Bear", "Cozy Craft Shop"], ["Mail Bear", "Cozy Craft Shop"], ["Storytime Bear", "Cozy Craft Shop"], ["Pastry Chef Bear", "Cozy Craft Shop"], ["Acorn Bear", "Woodland Wonders"], ["Bluebell Bear", "Woodland Wonders"], ["Water Lily Bear", "Woodland Wonders"], ["Firefly Bear", "Woodland Wonders"], ["Lavender Garden Bear", "Woodland Wonders"], ["Sakura Bear", "Woodland Wonders"], ["Maple Leaf Bear", "Woodland Wonders"], ["Snowdrop Bear", "Woodland Wonders"], ["Pinecone Bear", "Woodland Wonders"], ["Frog Hood Bear", "Woodland Wonders"], ["Deer Garden Bear", "Woodland Wonders"], ["Forest Lantern Bear", "Woodland Wonders"], ["Beach Bear", "Summer Adventures"], ["Lemonade Bear", "Summer Adventures"], ["Seashell Bear", "Summer Adventures"], ["Captain Bear", "Summer Adventures"], ["Vacation Postcard Bear", "Summer Adventures"], ["Camera Bear", "Summer Adventures"], ["Roller Skate Bear", "Summer Adventures"], ["Festival Bear", "Summer Adventures"], ["Picnic Basket Bear", "Summer Adventures"], ["Hot Air Balloon Bear", "Summer Adventures"], ["Strawberry Soda Bear", "Summer Adventures"], ["Pool Float Bear", "Summer Adventures"], ["Pumpkin Bear", "Autumn Magic"], ["Candy Corn Bear", "Autumn Magic"], ["Ghost Sheet Bear", "Autumn Magic"], ["Potion Witch Bear", "Autumn Magic"], ["Scarecrow Bear", "Autumn Magic"], ["Apple Cider Bear", "Autumn Magic"], ["Maple Latte Bear", "Autumn Magic"], ["Harvest Basket Bear", "Autumn Magic"], ["Bat Bow Bear", "Autumn Magic"], ["Spider Lily Bear", "Autumn Magic"], ["Cozy Sweater Bear", "Autumn Magic"], ["Cookie Witch Bear", "Autumn Magic"], ["Christmas Rose Bear", "Winter Holidays"], ["Gingerbread Bear", "Winter Holidays"], ["Peppermint Bear", "Winter Holidays"], ["Snow Angel Bear", "Winter Holidays"], ["Ice Princess Bear", "Winter Holidays"], ["Gift Box Bear", "Winter Holidays"], ["Reindeer Bear", "Winter Holidays"], ["Cocoa Bear", "Winter Holidays"], ["Snow Globe Bear", "Winter Holidays"], ["Caroler Bear", "Winter Holidays"], ["Cookie Tin Bear", "Winter Holidays"], ["New Year Sparkle Bear", "Winter Holidays"], ["Cupid Bear", "Rose Romance"], ["Love Letter Bear", "Rose Romance"], ["Heart Lock Bear", "Rose Romance"], ["Paris Cafe Bear", "Rose Romance"], ["Rose Perfume Bear", "Rose Romance"], ["Chocolate Box Bear", "Rose Romance"], ["Jewelry Box Bear", "Rose Romance"], ["Ballet Recital Bear", "Rose Romance"], ["Pearl Bear", "Rose Romance"], ["Vanity Mirror Bear", "Rose Romance"], ["Swan Lake Bear", "Rose Romance"], ["Bouquet Bride Bear", "Rose Romance"]];
+const PRB_COLLECTION_COLORS = ['#ffd6e6','#ffe9c7','#ffe0ec','#e8dcff','#ffe6d6','#dff3e4','#d9efff','#ffe2c4','#e6ecff','#ffd9e4'];
+const PRB_BEARS = (() => {
+  const procedural = [];
+  PRB_THEMES.forEach((t, ti) => PRB_ACCESSORIES.forEach((a, ai) => procedural.push({ theme: t, acc: a, expr: PRB_EXPRESSIONS[(ti * 3 + ai) % PRB_EXPRESSIONS.length] })));
+  const cols = [...new Set(PRB_CATALOG.map(c => c[1]))];
+  return PRB_CATALOG.map(([name, collection], i) => {
+    const pos = i % 12, tier = pos < 6 ? 'common' : pos < 9 ? 'rare' : pos < 11 ? 'epic' : 'legendary';
+    const p = procedural[i], ci = cols.indexOf(collection), cc = PRB_COLLECTION_COLORS[ci % 10];
+    return { id: i + 1, name, collection, tier, theme: p.theme, acc: p.acc, expr: p.expr, card: ['#fff7fb', cc] };
+  });
+})();
+
+/* Art: Diamond's PNGs (PRB_ART_BASE/001.png ...) with the drawn bear as a fallback */
+let PRB_ART_BASE = '';
+function prbBearArt(bear, size) {
+  const base = (PRB_ART_BASE || '').trim();
+  if (!base) return prbBearSVG(bear, size);
+  const url = base.replace(/\/$/, '') + '/' + String(bear.id).padStart(3, '0') + '.png';
+  return `<img class="prb-bear-img" src="${url}" width="${size}" height="${size}" alt="${bear.name}" data-id="${bear.id}" data-size="${size}" onerror="prbArtFallback(this)">`;
+}
+function prbArtFallback(img) {
+  const b = PRB_BEARS[Number(img.dataset.id) - 1]; if (!b) return;
+  img.outerHTML = prbBearSVG(b, Number(img.dataset.size));
+}
+
+/* little drawing helpers */
+function prbRose(x, y, r, c = '#ff7fa8', d = '#e0507f') {
+  return `<g transform="translate(${x} ${y}) scale(${r / 10})">
+    <path d="M-9 4 q-8 4 -11 -2 q7 -4 11 2z M9 4 q8 4 11 -2 q-7 -4 -11 2z" fill="#7fc38c"/>
+    <circle r="10" fill="${c}"/><path d="M-7 -1 q7 -10 14 0 q-7 9 -14 0z" fill="${d}" opacity=".55"/>
+    <path d="M-4 0 q4 -6 8 0 q-4 5 -8 0z" fill="${d}"/><path d="M-9 3 q9 9 18 0" fill="none" stroke="${d}" stroke-width="1.6" opacity=".7"/>
+    <circle cx="-3" cy="-5" r="2.2" fill="#fff" opacity=".5"/></g>`;
+}
+function prbStar(x, y, r, c = '#ffd76a', s = '#e9b23a') {
+  return `<path transform="translate(${x} ${y}) scale(${r / 10})" d="M0 -10 l2.9 6 6.6 .9 -4.8 4.6 1.2 6.5 -5.9 -3.1 -5.9 3.1 1.2 -6.5 -4.8 -4.6 6.6 -.9z" fill="${c}" stroke="${s}" stroke-width="1.4" stroke-linejoin="round"/>`;
+}
+function prbHeart(x, y, r, c) {
+  return `<path transform="translate(${x} ${y}) scale(${r / 10})" d="M0 8 C-12 0 -11 -9 -5 -9 C-2 -9 0 -6 0 -5 C0 -6 2 -9 5 -9 C11 -9 12 0 0 8z" fill="${c}"/>`;
+}
+function prbBow(x, y, s, c, center) {
+  return `<g transform="translate(${x} ${y}) scale(${s})">
+    <path d="M-2 4 l-8 16 6 -2 3 5 3 -17z M2 4 l8 16 -6 -2 -3 5 -3 -17z" fill="${c}" opacity=".9"/>
+    <path d="M0 0 C-14 -16 -30 -10 -26 2 C-23 12 -10 8 0 0z" fill="${c}"/><path d="M0 0 C14 -16 30 -10 26 2 C23 12 10 8 0 0z" fill="${c}"/>
+    <path d="M-4 -1 C-12 -9 -20 -7 -21 -1 M4 -1 C12 -9 20 -7 21 -1" fill="none" stroke="#fff" stroke-width="2" opacity=".45" stroke-linecap="round"/>
+    ${center || `<circle r="6" fill="${c}" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>`}</g>`;
+}
+
+let PRB_UID = 0;
+function prbBearSVG(bear, size) {
+  const t = bear.theme, u = 'b' + (++PRB_UID), L = t.line, F = `url(#${u}f)`;
+  const eyeC = '#5b2c3c', noseC = '#8a3f58';
+  let defs = `<radialGradient id="${u}f" cx="42%" cy="30%" r="80%"><stop offset="0" stop-color="${t.fur}"/><stop offset=".65" stop-color="${t.fur}"/><stop offset="1" stop-color="${t.fur2}"/></radialGradient>`;
+  if (t.rainbow) defs = `<linearGradient id="${u}f" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffc4e3"><animate attributeName="stop-color" values="#ffc4e3;#c3b0ff;#b4ecff;#fff0b0;#ffc4e3" dur="5s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#c3b0ff"><animate attributeName="stop-color" values="#c3b0ff;#b4ecff;#fff0b0;#ffc4e3;#c3b0ff" dur="5s" repeatCount="indefinite"/></stop></linearGradient>`;
+  defs += `<filter id="${u}z" x="-12%" y="-12%" width="124%" height="124%"><feTurbulence type="fractalNoise" baseFrequency="0.95" numOctaves="2" seed="${bear.id}"/><feDisplacementMap in="SourceGraphic" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="${u}b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter>`;
+  defs += `<radialGradient id="${u}e" cx="50%" cy="70%" r="70%"><stop offset="0" stop-color="#8a4660"/><stop offset=".55" stop-color="#4a1d30"/><stop offset="1" stop-color="#2a0f1b"/></radialGradient>
+    <radialGradient id="${u}m" cx="45%" cy="35%" r="70%"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="${t.muzzle}"/><stop offset="1" stop-color="${t.inner}"/></radialGradient>
+    <radialGradient id="${u}i" cx="50%" cy="55%" r="60%"><stop offset="0" stop-color="${t.inner}"/><stop offset=".75" stop-color="${t.inner}"/><stop offset="1" stop-color="${t.fur2}"/></radialGradient>
+    <radialGradient id="${u}n" cx="40%" cy="30%" r="70%"><stop offset="0" stop-color="#c46a88"/><stop offset="1" stop-color="#6e2a44"/></radialGradient>
+    <filter id="${u}t" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9 0.35" numOctaves="2" seed="${bear.id + 7}" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -2.2 1.35"/></filter>
+    <filter id="${u}t2" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.55 1.8" numOctaves="2" seed="${bear.id + 3}"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 .35  0 0 0 0 .12  0 0 0 0 .25  0 0 0 -2.4 1.25"/></filter>
+    <clipPath id="${u}k"><circle cx="50" cy="46" r="22"/><circle cx="150" cy="46" r="22"/><ellipse cx="100" cy="156" rx="46" ry="36"/><ellipse cx="58" cy="150" rx="13" ry="19" transform="rotate(28 58 150)"/><ellipse cx="142" cy="150" rx="13" ry="19" transform="rotate(-28 142 150)"/><ellipse cx="72" cy="182" rx="18" ry="14"/><ellipse cx="128" cy="182" rx="18" ry="14"/><ellipse cx="100" cy="88" rx="64" ry="54"/></clipPath>
+    <clipPath id="${u}h"><ellipse cx="100" cy="88" rx="64" ry="54"/></clipPath>
+    <filter id="${u}b4" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>`;
+  /* fluffy tufts around an ellipse edge */
+  const tufts = (cx, cy, rx, ry, n, col, w, len, a0 = 0, a1 = 360) => {
+    let d = '';
+    for (let i = 0; i < n; i++) {
+      const a = (a0 + (a1 - a0) * (i + .5) / n) * Math.PI / 180, j = ((i * 37 + bear.id * 13) % 10) / 10;
+      const ca = Math.cos(a), sa = Math.sin(a), r1 = 1 - (len * .9) / Math.max(rx, ry), r2 = 1 + (len * (.35 + j * .3)) / Math.max(rx, ry);
+      const x1 = cx + ca * rx * r1, y1 = cy + sa * ry * r1, x2 = cx + ca * rx * r2 - sa * 2.5, y2 = cy + sa * ry * r2 + ca * 2.5;
+      d += `M${x1.toFixed(1)} ${y1.toFixed(1)}Q${(cx + ca * rx * 1.0).toFixed(1)} ${(cy + sa * ry * 1.0).toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`;
+    }
+    return `<path d="${d}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`;
+  };
+  const fluff = (cx, cy, rx, ry, n, a0, a1) => tufts(cx, cy, rx, ry, n, L, 1.6, 3.6, a0, a1) + tufts(cx, cy, rx, ry, n, t.fur2, 2.6, 3.8, a0, a1) + tufts(cx, cy, rx - 1.5, ry - 1.5, n, t.fur, 2.2, 3.4, a0 + 3, a1 + 3);
+  if (t.shine) defs += `<linearGradient id="${u}s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>`;
+  const fur = (shape) => shape.replace('/>', ` fill="${F}" stroke="${L}" stroke-width="2.4" stroke-opacity=".75"/>`);
+
+  /* ---- face ---- */
+  const open = (x) => `<ellipse cx="${x}" cy="88" rx="7.4" ry="8.6" fill="url(#${u}e)"/><ellipse cx="${x}" cy="88" rx="7.4" ry="8.6" fill="none" stroke="#3a1624" stroke-width="1"/><path d="M${x - 4.5} 92.5 q4.5 3 9 0" fill="none" stroke="#ff9fbd" stroke-width="1.6" stroke-linecap="round" opacity=".9"/><ellipse cx="${x + 2.4}" cy="84.2" rx="3.2" ry="3.6" fill="#fff"/><circle cx="${x - 2.4}" cy="90" r="1.3" fill="#fff"/><path d="M${x + 5} 82 l2.5 -2.5 M${x + 6.5} 85 l3 -1.2" stroke="#3a1624" stroke-width="1.3" stroke-linecap="round"/>`;
+  const happy = (x) => `<path d="M${x - 6.5} 90 q6.5 -8.5 13 0" fill="none" stroke="${eyeC}" stroke-width="3.2" stroke-linecap="round"/><path d="M${x + 6} 88.5 l2.6 -1.8" stroke="${eyeC}" stroke-width="1.4" stroke-linecap="round"/>`;
+  const wink = (x) => `<path d="M${x - 6} 85 l9 3.5 -9 3.5" fill="none" stroke="${eyeC}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const sleepy = (x) => `<path d="M${x - 6.5} 87 q6.5 6.5 13 0" fill="none" stroke="${eyeC}" stroke-width="3.2" stroke-linecap="round"/><path d="M${x - 6.5} 87.5 l-2.6 1.6 M${x + 6.5} 87.5 l2.6 1.6 M${x} 93.4 v2.2" stroke="${eyeC}" stroke-width="1.4" stroke-linecap="round"/>`;
+  let eyes, mouth = `<path d="M93 107 q3.5 4 7 0 q3.5 4 7 0" fill="none" stroke="${noseC}" stroke-width="2.2" stroke-linecap="round"/>`;
+  const openMouth = `<path d="M94 106 q6 10 12 0z" fill="#e0607f" stroke="${noseC}" stroke-width="2" stroke-linejoin="round"/><path d="M97 109 q3 2.5 6 0" fill="#ffa3bb"/>`;
+  switch (bear.expr) {
+    case 'wink':  eyes = open(74) + `<path d="M131 85 l-9 3.5 9 3.5" fill="none" stroke="${eyeC}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`; mouth = openMouth; break;
+    case 'wink2': eyes = wink(68) + open(126); break;
+    case 'happy': eyes = happy(74) + happy(126); mouth = openMouth; break;
+    case 'sleepy': eyes = sleepy(74) + sleepy(126); break;
+    case 'smile': eyes = happy(74) + happy(126); break;
+    case 'shy':   eyes = sleepy(74) + sleepy(126); break;
+    default:      eyes = open(74) + open(126);
+  }
+  const cheeks = `<g filter="url(#${u}b)"><ellipse cx="60" cy="101" rx="11" ry="6.5" fill="#ff8fb0" opacity=".7"/><ellipse cx="140" cy="101" rx="11" ry="6.5" fill="#ff8fb0" opacity=".7"/></g>` +
+    (bear.expr === 'shy' ? `<g stroke="#ff7fa3" stroke-width="1.6" stroke-linecap="round"><path d="M55 98 l-3 5 M60 98 l-3 5 M65 98 l-3 5 M135 98 l-3 5 M140 98 l-3 5 M145 98 l-3 5"/></g>` : '');
+
+  /* ---- paws ---- */
+  const foot = (x) => `${fur(`<ellipse cx="${x}" cy="182" rx="18" ry="14"/>`)}`;
+  const pad = (x) => `<ellipse cx="${x}" cy="184" rx="11.5" ry="9" fill="url(#${u}m)"/>${prbHeart(x, 185.5, 6.5, '#ff8fb3')}
+    <circle cx="${x - 7}" cy="175.5" r="2.6" fill="#ff9fbd"/><circle cx="${x}" cy="173.5" r="2.6" fill="#ff9fbd"/><circle cx="${x + 7}" cy="175.5" r="2.6" fill="#ff9fbd"/>`;
+
+  /* ---- accessories ---- */
+  let back = '', top = '', held = '', neck = prbBow(100, 136, .62, t.bow, null);
+  switch (bear.acc.key) {
+    case 'roses':
+      top = prbRose(64, 52, 10) + prbRose(82, 41, 12.5) + prbRose(101, 40, 9, '#ffa0bf', '#e5668f') + `<circle cx="72" cy="44" r="2.4" fill="#fff"/><circle cx="92" cy="34" r="2" fill="#fff"/>`; break;
+    case 'bigbow':
+      top = prbBow(142, 44, 1.05, t.bow, prbRose(0, 0, 7)); neck = prbBow(100, 136, .78, t.bow, prbRose(0, 0, 6)); break;
+    case 'witch':
+      top = `<g transform="translate(104 42) rotate(-12)"><ellipse cx="0" cy="8" rx="46" ry="10" fill="#9b7be6" stroke="#6f4fc2" stroke-width="2"/>
+        <path d="M-24 6 C-20 -14 -8 -30 4 -44 C10 -50 22 -48 26 -40 C18 -42 12 -36 14 -24 C16 -10 22 0 24 6z" fill="#a98af0" stroke="#6f4fc2" stroke-width="2"/>
+        <path d="M-22 1 q22 8 44 0 l1 6 q-23 8 -46 0z" fill="#ff8fb8"/>${prbStar(-6, -14, 5)}${prbStar(10, -30, 3.5)}<circle cx="6" cy="-4" r="2" fill="#ffe680"/></g>`;
+      neck = prbBow(100, 136, .62, '#a98af0', null); break;
+    case 'beret':
+      top = `<g transform="translate(96 38) rotate(-10)"><ellipse rx="40" ry="15" fill="#c9576f" stroke="#9e3a52" stroke-width="2"/><ellipse cx="-4" cy="-5" rx="30" ry="9" fill="#d96a83" opacity=".7"/><path d="M0 -14 q2 -8 6 -9" stroke="#9e3a52" stroke-width="3" stroke-linecap="round" fill="none"/></g>`;
+      held = `<g transform="translate(100 163)"><path d="M-17 -8 h34 q0 20 -17 20 q-17 0 -17 -20z" fill="#fff" stroke="#e5a9bd" stroke-width="2"/><path d="M17 -4 q9 0 8 7 q-1 6 -10 5" fill="none" stroke="#e5a9bd" stroke-width="2.6"/>
+        <ellipse cx="0" cy="-8" rx="17" ry="4" fill="#c99a6b" stroke="#e5a9bd" stroke-width="2"/>${prbHeart(0, 3, 5, '#ff8fb3')}<ellipse cx="0" cy="14" rx="24" ry="4" fill="#fff" stroke="#e5a9bd" stroke-width="2"/>
+        <path d="M-5 -16 q-3 -6 1 -10 M4 -16 q-3 -6 1 -10" stroke="#fff" stroke-width="2" fill="none" opacity=".8" stroke-linecap="round"/></g>`;
+      neck = `<path d="M70 132 q30 10 60 0 l-4 8 q-26 8 -52 0z" fill="#bfe2ff" stroke="#90c2ea" stroke-width="1.5"/>`; break;
+    case 'berry':
+      top = `<g transform="translate(100 36)"><path d="M-22 4 C-22 -20 22 -20 22 4 C22 10 -22 10 -22 4z" fill="#ff4f6e" stroke="#d52f50" stroke-width="2"/>
+        <g fill="#ffe7a3">${[[-12, -4], [0, -10], [12, -4], [-6, 2], [6, 2], [-4, -14], [8, -12]].map(p => `<ellipse cx="${p[0]}" cy="${p[1]}" rx="1.4" ry="2.1"/>`).join('')}</g>
+        <path d="M-14 -16 l7 2 7 -7 7 7 7 -2 -4 6 -10 1 -10 -1z" fill="#6fbf7d" stroke="#3f8f52" stroke-width="1.4"/></g>`;
+      held = `<g transform="translate(140 160) rotate(14)"><path d="M0 18 C-16 6 -16 -10 0 -10 C16 -10 16 6 0 18z" fill="#ff4f6e" stroke="#d52f50" stroke-width="2"/>
+        <g fill="#ffe7a3"><ellipse cx="-5" cy="-2" rx="1.2" ry="1.8"/><ellipse cx="5" cy="-2" rx="1.2" ry="1.8"/><ellipse cx="0" cy="5" rx="1.2" ry="1.8"/><ellipse cx="-6" cy="7" rx="1.2" ry="1.8"/><ellipse cx="6" cy="7" rx="1.2" ry="1.8"/></g>
+        <path d="M-9 -11 l5 1 4 -5 4 5 5 -1 -3 4 -12 0z" fill="#6fbf7d" stroke="#3f8f52" stroke-width="1.2"/></g>`; break;
+    case 'stars':
+      top = prbStar(54, 38, 11) + prbStar(146, 38, 11) + prbStar(118, 46, 5, '#fff3b0');
+      neck = prbBow(100, 136, .62, '#8f93e8', prbStar(0, 0, 7)); break;
+    case 'bouquet':
+      held = `<g transform="translate(100 160)"><path d="M-14 4 l14 22 14 -22z" fill="#fff" stroke="#f0b9cb" stroke-width="2"/><path d="M-10 8 q10 6 20 0" stroke="#f0b9cb" fill="none" stroke-width="1.5"/>
+        ${prbRose(-11, -4, 9)}${prbRose(11, -4, 9, '#ffa0bf', '#e5668f')}${prbRose(0, -12, 10)}${prbBow(0, 14, .38, t.bow, null)}</g>`; break;
+    case 'locket':
+      neck = `<path d="M70 128 q30 16 60 0" fill="none" stroke="#e8b84a" stroke-width="2" stroke-dasharray="2.5 2"/>` +
+        `<g transform="translate(100 146)"><path d="M0 12 C-15 2 -14 -10 -6 -10 C-3 -10 0 -7 0 -6 C0 -7 3 -10 6 -10 C14 -10 15 2 0 12z" fill="#ffd36b" stroke="#c9922a" stroke-width="2"/>${prbHeart(0, 0, 4.5, '#ff7fa8')}</g>`; break;
+    case 'angel':
+      back = `<g fill="#fff" stroke="${L}" stroke-opacity=".6" stroke-width="2"><path d="M60 140 C30 140 14 118 16 96 C28 104 34 108 40 112 C32 100 32 88 38 80 C48 96 56 112 64 128z"/><path d="M140 140 C170 140 186 118 184 96 C172 104 166 108 160 112 C168 100 168 88 162 80 C152 96 144 112 136 128z"/></g>`;
+      top = `<ellipse cx="100" cy="22" rx="28" ry="7" fill="none" stroke="#ffd36b" stroke-width="5"/><ellipse cx="100" cy="22" rx="28" ry="7" fill="none" stroke="#fff6c8" stroke-width="1.5"/>`; break;
+    case 'tiara':
+      top = `<g transform="translate(100 40)"><path d="M-24 6 l-4 -20 12 9 16 -18 16 18 12 -9 -4 20z" fill="#ffd36b" stroke="#c9922a" stroke-width="2" stroke-linejoin="round"/>
+        ${prbHeart(0, -2, 5, '#ff7fa8')}<circle cx="-15" cy="1" r="2.6" fill="#b9e4ff"/><circle cx="15" cy="1" r="2.6" fill="#b9e4ff"/><circle cx="-28" cy="-14" r="2.4" fill="#fff"/><circle cx="28" cy="-14" r="2.4" fill="#fff"/></g>`; break;
+  }
+
+  const sparkles = t.sparkle ? [[26, 36, 0], [176, 140, .7], [24, 140, 1.4], [176, 30, 2.1], [150, 18, 1.1]].map(([x, y, d]) =>
+    `<path transform="translate(${x} ${y})" d="M0 -8 C1 -2 2 -1 8 0 C2 1 1 2 0 8 C-1 2 -2 1 -8 0 C-2 -1 -1 -2 0 -8z" fill="${t.rainbow ? '#ffe36b' : '#fff7c2'}"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="${d}s" repeatCount="indefinite"/></path>`).join('') : '';
+  const starPrint = t.key === 'starry' ? prbStar(78, 64, 4, '#fff3b0', '#e9c25a') + prbStar(130, 70, 3, '#fff3b0', '#e9c25a') + prbStar(84, 150, 3.2, '#fff3b0', '#e9c25a') : '';
+  const shine = t.shine ? `<rect x="-60" y="30" width="36" height="170" fill="url(#${u}s)" transform="skewX(-20)"><animate attributeName="x" values="-80;260" dur="2.8s" repeatCount="indefinite"/></rect>` : '';
+
+  const rainbowNote = t.rainbow ? 'opacity=".55"' : '';
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="${size}" height="${size}" class="prb-bear" overflow="visible"><defs>${defs}
+  <clipPath id="${u}c"><ellipse cx="100" cy="88" rx="64" ry="54"/><ellipse cx="100" cy="156" rx="46" ry="36"/></clipPath></defs>
+  <ellipse cx="100" cy="196" rx="62" ry="7" fill="#b8336d" opacity=".16" filter="url(#${u}b)"/>
+  ${back}
+  <g filter="url(#${u}z)">
+    ${fluff(50, 46, 22, 22, 22, 150, 390)}${fluff(150, 46, 22, 22, 22, 150, 390)}
+    ${fur('<circle cx="50" cy="46" r="22"/>')}${fur('<circle cx="150" cy="46" r="22"/>')}
+    ${fluff(100, 156, 46, 36, 34, -20, 200)}
+    ${fur('<ellipse cx="100" cy="156" rx="46" ry="36"/>')}
+    ${fur('<ellipse cx="58" cy="150" rx="13" ry="19" transform="rotate(28 58 150)"/>')}${fur('<ellipse cx="142" cy="150" rx="13" ry="19" transform="rotate(-28 142 150)"/>')}
+    ${fluff(72, 182, 18, 14, 16, 0, 360)}${fluff(128, 182, 18, 14, 16, 0, 360)}
+    ${foot(72)}${foot(128)}
+    ${fluff(100, 88, 64, 54, 72, 0, 360)}
+    ${fur('<ellipse cx="100" cy="88" rx="64" ry="54"/>')}
+  </g>
+  <g clip-path="url(#${u}k)">
+    <ellipse cx="100" cy="141" rx="50" ry="13" fill="${L}" opacity=".35" filter="url(#${u}b4)"/>
+    <ellipse cx="72" cy="170" rx="18" ry="6" fill="${L}" opacity=".3" filter="url(#${u}b4)"/><ellipse cx="128" cy="170" rx="18" ry="6" fill="${L}" opacity=".3" filter="url(#${u}b4)"/>
+    <rect x="0" y="0" width="200" height="200" filter="url(#${u}t)" opacity=".3" style="mix-blend-mode:soft-light"/>
+    <rect x="0" y="0" width="200" height="200" filter="url(#${u}t2)" opacity=".08"/>
+  </g>
+  <g clip-path="url(#${u}h)"><ellipse cx="100" cy="88" rx="64" ry="54" fill="none" stroke="${t.fur2}" stroke-width="14" opacity=".55" filter="url(#${u}b4)"/>
+    <ellipse cx="100" cy="150" rx="70" ry="22" fill="${t.fur2}" opacity=".35" filter="url(#${u}b4)"/></g>
+  <circle cx="50" cy="47" r="12" fill="url(#${u}i)"/><circle cx="150" cy="47" r="12" fill="url(#${u}i)"/>
+  <ellipse cx="46" cy="42" rx="4" ry="3" fill="#fff" opacity=".45" filter="url(#${u}b)"/><ellipse cx="146" cy="42" rx="4" ry="3" fill="#fff" opacity=".45" filter="url(#${u}b)"/>
+  <ellipse cx="100" cy="162" rx="27" ry="21" fill="${t.muzzle}" opacity=".9" filter="url(#${u}b)"/>
+  ${pad(72)}${pad(128)}
+  <ellipse cx="76" cy="58" rx="28" ry="13" fill="#fff" opacity=".42" filter="url(#${u}b4)"/>
+  <ellipse cx="70" cy="140" rx="14" ry="6" fill="#fff" opacity=".3" filter="url(#${u}b4)"/>
+  <g clip-path="url(#${u}c)">${shine}</g>
+  ${starPrint}
+  <ellipse cx="100" cy="107" rx="20" ry="9" fill="${L}" opacity=".28" filter="url(#${u}b)"/>
+  <ellipse cx="100" cy="103" rx="21" ry="14.5" fill="url(#${u}m)"/>
+  <ellipse cx="100" cy="98" rx="5.6" ry="4.1" fill="url(#${u}n)"/><ellipse cx="98.3" cy="96.6" rx="2" ry="1.2" fill="#fff" opacity=".85"/>
+  ${eyes}${mouth}${cheeks}
+  <circle cx="64" cy="99" r="1.4" fill="#fff" opacity=".9"/><circle cx="144" cy="99" r="1.4" fill="#fff" opacity=".9"/>
+  ${neck}${held}${top}${sparkles}
+</svg>`;
+}
+
+function prbCharmSVG(tier) {
+  const star = tier === 'epic' || tier === 'legendary';
+  return `<svg class="charm" viewBox="0 0 30 64"><g fill="none" stroke="#e8b84a" stroke-width="2.6">${[4, 14, 24].map(y => `<ellipse cx="15" cy="${y}" rx="3.6" ry="5"/>`).join('')}</g>` +
+    (star ? `<path transform="translate(15 44) scale(1.25)" d="M0 -10 l2.9 6 6.6 .9 -4.8 4.6 1.2 6.5 -5.9 -3.1 -5.9 3.1 1.2 -6.5 -4.8 -4.6 6.6 -.9z" fill="#ffd76a" stroke="#c9922a" stroke-width="1.4"/>`
+          : `<path transform="translate(15 42) scale(1.25)" d="M0 8 C-12 0 -11 -9 -5 -9 C-2 -9 0 -6 0 -5 C0 -6 2 -9 5 -9 C11 -9 12 0 0 8z" fill="#ffd76a" stroke="#c9922a" stroke-width="1.4"/><path transform="translate(15 42) scale(.6)" d="M0 8 C-12 0 -11 -9 -5 -9 C-2 -9 0 -6 0 -5 C0 -6 2 -9 5 -9 C11 -9 12 0 0 8z" fill="#ff7fa8"/>`) + `</svg>`;
+}
+function prbTagHTML(bear, size = 140, extra = '') {
+  const T = PRB_TIERS[bear.tier], c = bear.card;
+  return `<div class="prb-tag" style="--c1:${c[0]};--c2:${c[1]};--edge:${T.color};--tier:${T.color}">${prbCharmSVG(bear.tier)}
+    <span class="rar">${T.label}</span><div class="bearwrap">${prbBearArt(bear, size)}</div>
+    <div class="nm">${bear.name}</div><div class="num">#${String(bear.id).padStart(3, '0')} · ${bear.collection}</div>${extra}<div class="hearts">⇢ ♥ ⇠</div></div>`;
+}
+
+document.getElementById('odds').innerHTML='Chance per box: '+Object.values(PRB_TIERS).map(t=>`<b style="background:${t.color}">${t.label} ${t.weight}%</b>`).join('');
+PRB_ART_BASE='bears';
+const cols=[...new Set(PRB_BEARS.map(b=>b.collection))];
+document.getElementById('g').outerHTML=cols.map(c=>`<h2 class="col"><span>🌹 ${c} 🌹</span></h2><div class="grid">${PRB_BEARS.filter(b=>b.collection===c).map(b=>prbTagHTML(b,180)).join('')}</div>`).join('');
+</script></body></html>
