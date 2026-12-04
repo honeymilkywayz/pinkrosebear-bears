@@ -12,6 +12,13 @@ h1 span{color:#7a2f4f}
 .odds b{display:inline-block;color:#fff;border-radius:999px;padding:0 10px;margin:0 3px}
 .col{text-align:center;margin:40px 0 0}.col span{display:inline-block;background:#fff;border:3px solid #ffb3cc;border-radius:999px;padding:2px 26px;font-size:26px;font-weight:800;color:#d04a83;box-shadow:0 4px 12px rgba(214,90,140,.2)}
 .watch{display:inline-block;margin-top:14px;background:#fff;color:#d04a83;font-weight:800;text-decoration:none;border:3px solid #ff9cc0;border-radius:999px;padding:6px 22px}
+.find{margin:22px auto 0;max-width:460px}.find label{display:block;font-weight:800;font-size:18px}
+.find div{display:flex;gap:8px;margin-top:6px}.find input{flex:1;min-width:0;font:600 16px 'Baloo 2',sans-serif;padding:10px 16px;border-radius:999px;border:3px solid #ffb3cc;color:#b8336d;outline:none}
+.find input:focus{border-color:#ff6f9c}.find button{font:800 16px 'Baloo 2',sans-serif;border:0;border-radius:999px;padding:0 20px;background:#ff6f9c;color:#fff;cursor:pointer;min-height:44px}
+#mine{margin:16px auto 0;max-width:560px;font-weight:700}#mine .card{background:#fff;border:3px solid #ffb3cc;border-radius:22px;padding:12px 18px}
+#mine .big{font-size:26px;font-weight:800;color:#d04a83}#mine .bar{height:14px;background:#ffe3ee;border-radius:999px;overflow:hidden;margin:6px 0}#mine .bar i{display:block;height:100%;background:linear-gradient(90deg,#ff8fb8,#ff5c93)}
+#board{margin:14px auto 0;max-width:560px;font-weight:700;font-size:15px}#board b{color:#d04a83}#board span{display:inline-block;background:#fff;border-radius:999px;padding:2px 12px;margin:3px;border:2px solid #ffd0e0;cursor:pointer}
+.prb-tag.missing .bearwrap{filter:grayscale(1) opacity(.28)}.prb-tag.missing{opacity:.75}.prb-tag.owned{box-shadow:0 0 0 3px #ff5c93,0 0 22px rgba(255,92,147,.5)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,210px);justify-content:center;gap:52px 20px;padding:50px 24px 10px}
 .prb-tag{position:relative;width:210px;padding:34px 10px 26px;border-radius:30px 30px 24px 24px;text-align:center;
   background:radial-gradient(circle at 20% 15%,rgba(255,255,255,.9) 0 2px,transparent 3px) 0 0/26px 26px,linear-gradient(170deg,var(--c1),var(--c2));
@@ -28,7 +35,9 @@ h1 span{color:#7a2f4f}
 
 </style></head><body>
 <header><div class="pill">♥ PinkRoseBear ♥</div><h1>PinkRoseBear<br><span>Blind Box</span></h1><div class="ribbon">✦ COLLECTION ✦</div>
-<div class="odds" id="odds"></div></header>
+<div class="odds" id="odds"></div>
+<form class="find" id="find"><label for="who">Find your collection</label><div><input id="who" placeholder="Your Twitch name" autocomplete="off"><button>Show my bears</button></div></form>
+<div id="mine"></div><div id="board"></div></header>
 <div class="grid" id="g"></div>
 <script>/* ===== PinkRoseBear: 120 plush blind-box bears ===== */
 const PRB_THEMES = [
@@ -278,7 +287,7 @@ function prbCharmSVG(tier) {
 }
 function prbTagHTML(bear, size = 140, extra = '') {
   const T = PRB_TIERS[bear.tier], c = bear.card;
-  return `<div class="prb-tag" style="--c1:${c[0]};--c2:${c[1]};--edge:${T.color};--tier:${T.color}">${prbCharmSVG(bear.tier)}
+  return `<div class="prb-tag" data-id="${bear.id}" style="--c1:${c[0]};--c2:${c[1]};--edge:${T.color};--tier:${T.color}">${prbCharmSVG(bear.tier)}
     <span class="rar">${T.label}</span><div class="bearwrap">${prbBearArt(bear, size)}</div>
     <div class="nm">${bear.name}</div><div class="num">#${String(bear.id).padStart(3, '0')} · ${bear.collection}</div>${extra}<div class="hearts">⇢ ♥ ⇠</div></div>`;
 }
@@ -286,5 +295,20 @@ function prbTagHTML(bear, size = 140, extra = '') {
 document.getElementById('odds').innerHTML='Chance per box: '+Object.values(PRB_TIERS).map(t=>`<b style="background:${t.color}">${t.label} ${t.weight}%</b>`).join('');
 PRB_ART_BASE='bears';
 const cols=[...new Set(PRB_BEARS.map(b=>b.collection))];
+let DATA=null;
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+fetch('collections.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{DATA=d;board();if(location.hash.length>1)show(decodeURIComponent(location.hash.slice(1)))}).catch(()=>{});
+function board(){if(!DATA||!DATA.viewers)return;const top=Object.values(DATA.viewers).sort((a,b)=>b.bears.length-a.bears.length).slice(0,10);
+ if(!top.length)return;document.getElementById('board').innerHTML='<b>Top collectors:</b> '+top.map((v,i)=>`<span data-n="${esc(v.name)}">${i+1}. ${esc(v.name)} · ${v.bears.length}</span>`).join('');
+ document.querySelectorAll('#board span').forEach(s=>s.onclick=()=>{document.getElementById('who').value=s.dataset.n;show(s.dataset.n)});}
+function show(name){const m=document.getElementById('mine'),key=name.replace(/^@/,'').trim().toLowerCase();if(!key){return}
+ document.querySelectorAll('.prb-tag').forEach(t=>t.classList.remove('owned','missing'));
+ if(!DATA){m.innerHTML='<div class="card">Collections haven\'t been posted yet. Check back after the next stream!</div>';return}
+ const v=DATA.viewers[key];history.replaceState(null,'','#'+encodeURIComponent(key));
+ if(!v){m.innerHTML=`<div class="card">No bears for <b>${esc(name)}</b> yet. Cheer bits or tip on stream to open a surprise box!</div>`;return}
+ const own=new Set(v.bears);document.querySelectorAll('.prb-tag').forEach(t=>t.classList.add(own.has(+t.dataset.id)?'owned':'missing'));
+ const upd=DATA.updated?new Date(DATA.updated).toLocaleDateString():'';
+ m.innerHTML=`<div class="card"><div class="big">${esc(v.name)}'s collection</div><div class="bar"><i style="width:${own.size/120*100}%"></i></div>${own.size} of 120 bears collected. Your bears glow pink below, and the gray ones are still waiting to be found.${upd?`<br><small>Updated ${upd}</small>`:''}</div>`;}
+document.getElementById('find').onsubmit=e=>{e.preventDefault();show(document.getElementById('who').value)};
 document.getElementById('g').outerHTML=cols.map(c=>`<h2 class="col"><span>🌹 ${c} 🌹</span></h2><div class="grid">${PRB_BEARS.filter(b=>b.collection===c).map(b=>prbTagHTML(b,180)).join('')}</div>`).join('');
 </script></body></html>
