@@ -1,962 +1,1682 @@
 [
-  {
-    "id": 1,
-    "name": "Rose Crown Bear",
-    "collection": "Classics",
-    "file": "bears/01-classics/001-rose-crown-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 2,
-    "name": "Lavender Dream Bear",
-    "collection": "Classics",
-    "file": "bears/01-classics/002-lavender-dream-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 3,
-    "name": "Cream Beret Tea Bear",
-    "collection": "Classics",
-    "file": "bears/01-classics/003-cream-beret-tea-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 4,
-    "name": "Strawberry Berry Bear",
-    "collection": "Classics",
-    "file": "bears/01-classics/004-strawberry-berry-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 5,
-    "name": "Starry Night Bear",
-    "collection": "Classics",
-    "file": "bears/01-classics/005-starry-night-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 6,
-    "name": "Blush Bouquet Bear",
-    "collection": "Classics",
-    "file": "bears/01-classics/006-blush-bouquet-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 7,
-    "name": "Honey Bee Bear",
-    "collection": "Classics",
-    "file": "bears/01-classics/007-honey-bee-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 8,
-    "name": "Boba Tea Bear",
-    "collection": "Classics",
-    "file": "bears/01-classics/008-boba-tea-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 9,
-    "name": "Mushroom Cottage Bear",
-    "collection": "Classics",
-    "file": "bears/01-classics/009-mushroom-cottage-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 10,
-    "name": "Sailor Ribbon Bear",
-    "collection": "Classics",
-    "file": "bears/01-classics/010-sailor-ribbon-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 11,
-    "name": "Sleepy Pajama Bear",
-    "collection": "Classics",
-    "file": "bears/01-classics/011-sleepy-pajama-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 12,
-    "name": "Royal Princess Bear",
-    "collection": "Classics",
-    "file": "bears/01-classics/012-royal-princess-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 13,
-    "name": "Tulip Garden Bear",
-    "collection": "Spring Garden",
-    "file": "bears/02-spring-garden/013-tulip-garden-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 14,
-    "name": "Daisy Picnic Bear",
-    "collection": "Spring Garden",
-    "file": "bears/02-spring-garden/014-daisy-picnic-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 15,
-    "name": "Cherry Blossom Bear",
-    "collection": "Spring Garden",
-    "file": "bears/02-spring-garden/015-cherry-blossom-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 16,
-    "name": "Sunflower Bear",
-    "collection": "Spring Garden",
-    "file": "bears/02-spring-garden/016-sunflower-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 17,
-    "name": "Butterfly Bow Bear",
-    "collection": "Spring Garden",
-    "file": "bears/02-spring-garden/017-butterfly-bow-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 18,
-    "name": "Rainy Day Umbrella Bear",
-    "collection": "Spring Garden",
-    "file": "bears/02-spring-garden/018-rainy-day-umbrella-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 19,
-    "name": "Bunny Hood Bear",
-    "collection": "Spring Garden",
-    "file": "bears/02-spring-garden/019-bunny-hood-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 20,
-    "name": "Clover Charm Bear",
-    "collection": "Spring Garden",
-    "file": "bears/02-spring-garden/020-clover-charm-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 21,
-    "name": "Rose Tea Party Bear",
-    "collection": "Spring Garden",
-    "file": "bears/02-spring-garden/021-rose-tea-party-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 22,
-    "name": "Gardener Bear",
-    "collection": "Spring Garden",
-    "file": "bears/02-spring-garden/022-gardener-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 23,
-    "name": "Swan Ballet Bear",
-    "collection": "Spring Garden",
-    "file": "bears/02-spring-garden/023-swan-ballet-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 24,
-    "name": "Petal Fairy Bear",
-    "collection": "Spring Garden",
-    "file": "bears/02-spring-garden/024-petal-fairy-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 25,
-    "name": "Cupcake Bear",
-    "collection": "Dessert Parade",
-    "file": "bears/03-dessert-parade/025-cupcake-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 26,
-    "name": "Macaron Bear",
-    "collection": "Dessert Parade",
-    "file": "bears/03-dessert-parade/026-macaron-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 27,
-    "name": "Donut Bear",
-    "collection": "Dessert Parade",
-    "file": "bears/03-dessert-parade/027-donut-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 28,
-    "name": "Candy Bear",
-    "collection": "Dessert Parade",
-    "file": "bears/03-dessert-parade/028-candy-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 29,
-    "name": "Chocolate Bear",
-    "collection": "Dessert Parade",
-    "file": "bears/03-dessert-parade/029-chocolate-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 30,
-    "name": "Marshmallow Bear",
-    "collection": "Dessert Parade",
-    "file": "bears/03-dessert-parade/030-marshmallow-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 31,
-    "name": "Cotton Candy Bear",
-    "collection": "Dessert Parade",
-    "file": "bears/03-dessert-parade/031-cotton-candy-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 32,
-    "name": "Sundae Bear",
-    "collection": "Dessert Parade",
-    "file": "bears/03-dessert-parade/032-sundae-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 33,
-    "name": "Lemon Tart Bear",
-    "collection": "Dessert Parade",
-    "file": "bears/03-dessert-parade/033-lemon-tart-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 34,
-    "name": "Matcha Dessert Bear",
-    "collection": "Dessert Parade",
-    "file": "bears/03-dessert-parade/034-matcha-dessert-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 35,
-    "name": "Cookie Bear",
-    "collection": "Dessert Parade",
-    "file": "bears/03-dessert-parade/035-cookie-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 36,
-    "name": "Pudding Bear",
-    "collection": "Dessert Parade",
-    "file": "bears/03-dessert-parade/036-pudding-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 37,
-    "name": "Angel Bear",
-    "collection": "Fantasy Dreams",
-    "file": "bears/04-fantasy-dreams/037-angel-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 38,
-    "name": "Moonlight Bear",
-    "collection": "Fantasy Dreams",
-    "file": "bears/04-fantasy-dreams/038-moonlight-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 39,
-    "name": "Rainbow Bear",
-    "collection": "Fantasy Dreams",
-    "file": "bears/04-fantasy-dreams/039-rainbow-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 40,
-    "name": "Cloud Bear",
-    "collection": "Fantasy Dreams",
-    "file": "bears/04-fantasy-dreams/040-cloud-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 41,
-    "name": "Crystal Bear",
-    "collection": "Fantasy Dreams",
-    "file": "bears/04-fantasy-dreams/041-crystal-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 42,
-    "name": "Mermaid Bear",
-    "collection": "Fantasy Dreams",
-    "file": "bears/04-fantasy-dreams/042-mermaid-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 43,
-    "name": "Fairy Tale Bear",
-    "collection": "Fantasy Dreams",
-    "file": "bears/04-fantasy-dreams/043-fairy-tale-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 44,
-    "name": "Unicorn Bear",
-    "collection": "Fantasy Dreams",
-    "file": "bears/04-fantasy-dreams/044-unicorn-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 45,
-    "name": "Dragon Guardian Bear",
-    "collection": "Fantasy Dreams",
-    "file": "bears/04-fantasy-dreams/045-dragon-guardian-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 46,
-    "name": "Spellbook Mage Bear",
-    "collection": "Fantasy Dreams",
-    "file": "bears/04-fantasy-dreams/046-spellbook-mage-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 47,
-    "name": "Star Lantern Bear",
-    "collection": "Fantasy Dreams",
-    "file": "bears/04-fantasy-dreams/047-star-lantern-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 48,
-    "name": "Dream Castle Bear",
-    "collection": "Fantasy Dreams",
-    "file": "bears/04-fantasy-dreams/048-dream-castle-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 49,
-    "name": "Baker Bear",
-    "collection": "Cozy Craft Shop",
-    "file": "bears/05-cozy-craft-shop/049-baker-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 50,
-    "name": "Barista Bear",
-    "collection": "Cozy Craft Shop",
-    "file": "bears/05-cozy-craft-shop/050-barista-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 51,
-    "name": "Florist Bear",
-    "collection": "Cozy Craft Shop",
-    "file": "bears/05-cozy-craft-shop/051-florist-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 52,
-    "name": "Artist Bear",
-    "collection": "Cozy Craft Shop",
-    "file": "bears/05-cozy-craft-shop/052-artist-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 53,
-    "name": "Bookshop Bear",
-    "collection": "Cozy Craft Shop",
-    "file": "bears/05-cozy-craft-shop/053-bookshop-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 54,
-    "name": "Seamstress Bear",
-    "collection": "Cozy Craft Shop",
-    "file": "bears/05-cozy-craft-shop/054-seamstress-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 55,
-    "name": "Knitting Bear",
-    "collection": "Cozy Craft Shop",
-    "file": "bears/05-cozy-craft-shop/055-knitting-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 56,
-    "name": "Music Box Bear",
-    "collection": "Cozy Craft Shop",
-    "file": "bears/05-cozy-craft-shop/056-music-box-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 57,
-    "name": "Candle Maker Bear",
-    "collection": "Cozy Craft Shop",
-    "file": "bears/05-cozy-craft-shop/057-candle-maker-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 58,
-    "name": "Mail Bear",
-    "collection": "Cozy Craft Shop",
-    "file": "bears/05-cozy-craft-shop/058-mail-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 59,
-    "name": "Storytime Bear",
-    "collection": "Cozy Craft Shop",
-    "file": "bears/05-cozy-craft-shop/059-storytime-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 60,
-    "name": "Pastry Chef Bear",
-    "collection": "Cozy Craft Shop",
-    "file": "bears/05-cozy-craft-shop/060-pastry-chef-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 61,
-    "name": "Acorn Bear",
-    "collection": "Woodland Wonders",
-    "file": "bears/06-woodland-wonders/061-acorn-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 62,
-    "name": "Bluebell Bear",
-    "collection": "Woodland Wonders",
-    "file": "bears/06-woodland-wonders/062-bluebell-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 63,
-    "name": "Water Lily Bear",
-    "collection": "Woodland Wonders",
-    "file": "bears/06-woodland-wonders/063-water-lily-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 64,
-    "name": "Firefly Bear",
-    "collection": "Woodland Wonders",
-    "file": "bears/06-woodland-wonders/064-firefly-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 65,
-    "name": "Lavender Garden Bear",
-    "collection": "Woodland Wonders",
-    "file": "bears/06-woodland-wonders/065-lavender-garden-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 66,
-    "name": "Sakura Bear",
-    "collection": "Woodland Wonders",
-    "file": "bears/06-woodland-wonders/066-sakura-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 67,
-    "name": "Maple Leaf Bear",
-    "collection": "Woodland Wonders",
-    "file": "bears/06-woodland-wonders/067-maple-leaf-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 68,
-    "name": "Snowdrop Bear",
-    "collection": "Woodland Wonders",
-    "file": "bears/06-woodland-wonders/068-snowdrop-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 69,
-    "name": "Pinecone Bear",
-    "collection": "Woodland Wonders",
-    "file": "bears/06-woodland-wonders/069-pinecone-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 70,
-    "name": "Frog Hood Bear",
-    "collection": "Woodland Wonders",
-    "file": "bears/06-woodland-wonders/070-frog-hood-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 71,
-    "name": "Deer Garden Bear",
-    "collection": "Woodland Wonders",
-    "file": "bears/06-woodland-wonders/071-deer-garden-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 72,
-    "name": "Forest Lantern Bear",
-    "collection": "Woodland Wonders",
-    "file": "bears/06-woodland-wonders/072-forest-lantern-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 73,
-    "name": "Beach Bear",
-    "collection": "Summer Adventures",
-    "file": "bears/07-summer-adventures/073-beach-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 74,
-    "name": "Lemonade Bear",
-    "collection": "Summer Adventures",
-    "file": "bears/07-summer-adventures/074-lemonade-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 75,
-    "name": "Seashell Bear",
-    "collection": "Summer Adventures",
-    "file": "bears/07-summer-adventures/075-seashell-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 76,
-    "name": "Captain Bear",
-    "collection": "Summer Adventures",
-    "file": "bears/07-summer-adventures/076-captain-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 77,
-    "name": "Vacation Postcard Bear",
-    "collection": "Summer Adventures",
-    "file": "bears/07-summer-adventures/077-vacation-postcard-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 78,
-    "name": "Camera Bear",
-    "collection": "Summer Adventures",
-    "file": "bears/07-summer-adventures/078-camera-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 79,
-    "name": "Roller Skate Bear",
-    "collection": "Summer Adventures",
-    "file": "bears/07-summer-adventures/079-roller-skate-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 80,
-    "name": "Festival Bear",
-    "collection": "Summer Adventures",
-    "file": "bears/07-summer-adventures/080-festival-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 81,
-    "name": "Picnic Basket Bear",
-    "collection": "Summer Adventures",
-    "file": "bears/07-summer-adventures/081-picnic-basket-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 82,
-    "name": "Hot Air Balloon Bear",
-    "collection": "Summer Adventures",
-    "file": "bears/07-summer-adventures/082-hot-air-balloon-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 83,
-    "name": "Strawberry Soda Bear",
-    "collection": "Summer Adventures",
-    "file": "bears/07-summer-adventures/083-strawberry-soda-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 84,
-    "name": "Pool Float Bear",
-    "collection": "Summer Adventures",
-    "file": "bears/07-summer-adventures/084-pool-float-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 85,
-    "name": "Pumpkin Bear",
-    "collection": "Autumn Magic",
-    "file": "bears/08-autumn-magic/085-pumpkin-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 86,
-    "name": "Candy Corn Bear",
-    "collection": "Autumn Magic",
-    "file": "bears/08-autumn-magic/086-candy-corn-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 87,
-    "name": "Ghost Sheet Bear",
-    "collection": "Autumn Magic",
-    "file": "bears/08-autumn-magic/087-ghost-sheet-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 88,
-    "name": "Potion Witch Bear",
-    "collection": "Autumn Magic",
-    "file": "bears/08-autumn-magic/088-potion-witch-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 89,
-    "name": "Scarecrow Bear",
-    "collection": "Autumn Magic",
-    "file": "bears/08-autumn-magic/089-scarecrow-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 90,
-    "name": "Apple Cider Bear",
-    "collection": "Autumn Magic",
-    "file": "bears/08-autumn-magic/090-apple-cider-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 91,
-    "name": "Maple Latte Bear",
-    "collection": "Autumn Magic",
-    "file": "bears/08-autumn-magic/091-maple-latte-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 92,
-    "name": "Harvest Basket Bear",
-    "collection": "Autumn Magic",
-    "file": "bears/08-autumn-magic/092-harvest-basket-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 93,
-    "name": "Bat Bow Bear",
-    "collection": "Autumn Magic",
-    "file": "bears/08-autumn-magic/093-bat-bow-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 94,
-    "name": "Spider Lily Bear",
-    "collection": "Autumn Magic",
-    "file": "bears/08-autumn-magic/094-spider-lily-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 95,
-    "name": "Cozy Sweater Bear",
-    "collection": "Autumn Magic",
-    "file": "bears/08-autumn-magic/095-cozy-sweater-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 96,
-    "name": "Cookie Witch Bear",
-    "collection": "Autumn Magic",
-    "file": "bears/08-autumn-magic/096-cookie-witch-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 97,
-    "name": "Christmas Rose Bear",
-    "collection": "Winter Holidays",
-    "file": "bears/09-winter-holidays/097-christmas-rose-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 98,
-    "name": "Gingerbread Bear",
-    "collection": "Winter Holidays",
-    "file": "bears/09-winter-holidays/098-gingerbread-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 99,
-    "name": "Peppermint Bear",
-    "collection": "Winter Holidays",
-    "file": "bears/09-winter-holidays/099-peppermint-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 100,
-    "name": "Snow Angel Bear",
-    "collection": "Winter Holidays",
-    "file": "bears/09-winter-holidays/100-snow-angel-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 101,
-    "name": "Ice Princess Bear",
-    "collection": "Winter Holidays",
-    "file": "bears/09-winter-holidays/101-ice-princess-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 102,
-    "name": "Gift Box Bear",
-    "collection": "Winter Holidays",
-    "file": "bears/09-winter-holidays/102-gift-box-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 103,
-    "name": "Reindeer Bear",
-    "collection": "Winter Holidays",
-    "file": "bears/09-winter-holidays/103-reindeer-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 104,
-    "name": "Cocoa Bear",
-    "collection": "Winter Holidays",
-    "file": "bears/09-winter-holidays/104-cocoa-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 105,
-    "name": "Snow Globe Bear",
-    "collection": "Winter Holidays",
-    "file": "bears/09-winter-holidays/105-snow-globe-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 106,
-    "name": "Caroler Bear",
-    "collection": "Winter Holidays",
-    "file": "bears/09-winter-holidays/106-caroler-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 107,
-    "name": "Cookie Tin Bear",
-    "collection": "Winter Holidays",
-    "file": "bears/09-winter-holidays/107-cookie-tin-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 108,
-    "name": "New Year Sparkle Bear",
-    "collection": "Winter Holidays",
-    "file": "bears/09-winter-holidays/108-new-year-sparkle-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 109,
-    "name": "Cupid Bear",
-    "collection": "Rose Romance",
-    "file": "bears/10-rose-romance/109-cupid-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 110,
-    "name": "Love Letter Bear",
-    "collection": "Rose Romance",
-    "file": "bears/10-rose-romance/110-love-letter-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 111,
-    "name": "Heart Lock Bear",
-    "collection": "Rose Romance",
-    "file": "bears/10-rose-romance/111-heart-lock-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 112,
-    "name": "Paris Cafe Bear",
-    "collection": "Rose Romance",
-    "file": "bears/10-rose-romance/112-paris-cafe-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 113,
-    "name": "Rose Perfume Bear",
-    "collection": "Rose Romance",
-    "file": "bears/10-rose-romance/113-rose-perfume-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 114,
-    "name": "Chocolate Box Bear",
-    "collection": "Rose Romance",
-    "file": "bears/10-rose-romance/114-chocolate-box-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 115,
-    "name": "Jewelry Box Bear",
-    "collection": "Rose Romance",
-    "file": "bears/10-rose-romance/115-jewelry-box-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 116,
-    "name": "Ballet Recital Bear",
-    "collection": "Rose Romance",
-    "file": "bears/10-rose-romance/116-ballet-recital-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 117,
-    "name": "Pearl Bear",
-    "collection": "Rose Romance",
-    "file": "bears/10-rose-romance/117-pearl-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 118,
-    "name": "Vanity Mirror Bear",
-    "collection": "Rose Romance",
-    "file": "bears/10-rose-romance/118-vanity-mirror-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 119,
-    "name": "Swan Lake Bear",
-    "collection": "Rose Romance",
-    "file": "bears/10-rose-romance/119-swan-lake-bear.png",
-    "width": 400,
-    "height": 400
-  },
-  {
-    "id": 120,
-    "name": "Bouquet Bride Bear",
-    "collection": "Rose Romance",
-    "file": "bears/10-rose-romance/120-bouquet-bride-bear.png",
-    "width": 400,
-    "height": 400
-  }
+ {
+  "id": 1,
+  "name": "Rose Bear",
+  "collection": "Classics",
+  "edition": "Boutique",
+  "file": "bears/001.png"
+ },
+ {
+  "id": 2,
+  "name": "Blush Bear",
+  "collection": "Classics",
+  "edition": "Boutique",
+  "file": "bears/002.png"
+ },
+ {
+  "id": 3,
+  "name": "Cream Bear",
+  "collection": "Classics",
+  "edition": "Boutique",
+  "file": "bears/003.png"
+ },
+ {
+  "id": 4,
+  "name": "Lavender Bear",
+  "collection": "Classics",
+  "edition": "Boutique",
+  "file": "bears/004.png"
+ },
+ {
+  "id": 5,
+  "name": "Starry Bear",
+  "collection": "Classics",
+  "edition": "Boutique",
+  "file": "bears/005.png"
+ },
+ {
+  "id": 6,
+  "name": "Berry Bear",
+  "collection": "Classics",
+  "edition": "Boutique",
+  "file": "bears/006.png"
+ },
+ {
+  "id": 7,
+  "name": "Honey Bear",
+  "collection": "Classics",
+  "edition": "Boutique",
+  "file": "bears/007.png"
+ },
+ {
+  "id": 8,
+  "name": "Caramel Bear",
+  "collection": "Classics",
+  "edition": "Boutique",
+  "file": "bears/008.png"
+ },
+ {
+  "id": 9,
+  "name": "Moon Bear",
+  "collection": "Classics",
+  "edition": "Boutique",
+  "file": "bears/009.png"
+ },
+ {
+  "id": 10,
+  "name": "Boba Bear",
+  "collection": "Classics",
+  "edition": "Boutique",
+  "file": "bears/010.png"
+ },
+ {
+  "id": 11,
+  "name": "Sleepy Bear",
+  "collection": "Classics",
+  "edition": "Boutique",
+  "file": "bears/011.png"
+ },
+ {
+  "id": 12,
+  "name": "Royal Bear",
+  "collection": "Classics",
+  "edition": "Boutique",
+  "file": "bears/012.png"
+ },
+ {
+  "id": 13,
+  "name": "Tulip Bear",
+  "collection": "Spring Garden",
+  "edition": "Boutique",
+  "file": "bears/013.png"
+ },
+ {
+  "id": 14,
+  "name": "Daisy Bear",
+  "collection": "Spring Garden",
+  "edition": "Boutique",
+  "file": "bears/014.png"
+ },
+ {
+  "id": 15,
+  "name": "Rose Garden Bear",
+  "collection": "Spring Garden",
+  "edition": "Boutique",
+  "file": "bears/015.png"
+ },
+ {
+  "id": 16,
+  "name": "Butterfly Bear",
+  "collection": "Spring Garden",
+  "edition": "Boutique",
+  "file": "bears/016.png"
+ },
+ {
+  "id": 17,
+  "name": "Lavender Bloom Bear",
+  "collection": "Spring Garden",
+  "edition": "Boutique",
+  "file": "bears/017.png"
+ },
+ {
+  "id": 18,
+  "name": "Watering Can Bear",
+  "collection": "Spring Garden",
+  "edition": "Boutique",
+  "file": "bears/018.png"
+ },
+ {
+  "id": 19,
+  "name": "Gardener Bear",
+  "collection": "Spring Garden",
+  "edition": "Boutique",
+  "file": "bears/019.png"
+ },
+ {
+  "id": 20,
+  "name": "Sakura Bear",
+  "collection": "Spring Garden",
+  "edition": "Boutique",
+  "file": "bears/020.png"
+ },
+ {
+  "id": 21,
+  "name": "Clover Bear",
+  "collection": "Spring Garden",
+  "edition": "Boutique",
+  "file": "bears/021.png"
+ },
+ {
+  "id": 22,
+  "name": "Bee Garden Bear",
+  "collection": "Spring Garden",
+  "edition": "Boutique",
+  "file": "bears/022.png"
+ },
+ {
+  "id": 23,
+  "name": "Mushroom Garden Bear",
+  "collection": "Spring Garden",
+  "edition": "Boutique",
+  "file": "bears/023.png"
+ },
+ {
+  "id": 24,
+  "name": "Morning Dew Bear",
+  "collection": "Spring Garden",
+  "edition": "Boutique",
+  "file": "bears/024.png"
+ },
+ {
+  "id": 25,
+  "name": "Cupcake Bear",
+  "collection": "Dessert Parade",
+  "edition": "Boutique",
+  "file": "bears/025.png"
+ },
+ {
+  "id": 26,
+  "name": "Strawberry Shortcake Bear",
+  "collection": "Dessert Parade",
+  "edition": "Boutique",
+  "file": "bears/026.png"
+ },
+ {
+  "id": 27,
+  "name": "Donut Bear",
+  "collection": "Dessert Parade",
+  "edition": "Boutique",
+  "file": "bears/027.png"
+ },
+ {
+  "id": 28,
+  "name": "Ice Cream Sundae Bear",
+  "collection": "Dessert Parade",
+  "edition": "Boutique",
+  "file": "bears/028.png"
+ },
+ {
+  "id": 29,
+  "name": "Macaron Bear",
+  "collection": "Dessert Parade",
+  "edition": "Boutique",
+  "file": "bears/029.png"
+ },
+ {
+  "id": 30,
+  "name": "Boba Parfait Bear",
+  "collection": "Dessert Parade",
+  "edition": "Boutique",
+  "file": "bears/030.png"
+ },
+ {
+  "id": 31,
+  "name": "Pancake Bear",
+  "collection": "Dessert Parade",
+  "edition": "Boutique",
+  "file": "bears/031.png"
+ },
+ {
+  "id": 32,
+  "name": "Chocolate Mousse Bear",
+  "collection": "Dessert Parade",
+  "edition": "Boutique",
+  "file": "bears/032.png"
+ },
+ {
+  "id": 33,
+  "name": "Mint Candy Bear",
+  "collection": "Dessert Parade",
+  "edition": "Boutique",
+  "file": "bears/033.png"
+ },
+ {
+  "id": 34,
+  "name": "Lemon Tart Bear",
+  "collection": "Dessert Parade",
+  "edition": "Boutique",
+  "file": "bears/034.png"
+ },
+ {
+  "id": 35,
+  "name": "Cotton Candy Bear",
+  "collection": "Dessert Parade",
+  "edition": "Boutique",
+  "file": "bears/035.png"
+ },
+ {
+  "id": 36,
+  "name": "Cherry Soda Bear",
+  "collection": "Dessert Parade",
+  "edition": "Boutique",
+  "file": "bears/036.png"
+ },
+ {
+  "id": 37,
+  "name": "Wizard Bear",
+  "collection": "Fantasy Dreams",
+  "edition": "Boutique",
+  "file": "bears/037.png"
+ },
+ {
+  "id": 38,
+  "name": "Moon Mage Bear",
+  "collection": "Fantasy Dreams",
+  "edition": "Boutique",
+  "file": "bears/038.png"
+ },
+ {
+  "id": 39,
+  "name": "Fairy Knight Bear",
+  "collection": "Fantasy Dreams",
+  "edition": "Boutique",
+  "file": "bears/039.png"
+ },
+ {
+  "id": 40,
+  "name": "Crystal Prince Bear",
+  "collection": "Fantasy Dreams",
+  "edition": "Boutique",
+  "file": "bears/040.png"
+ },
+ {
+  "id": 41,
+  "name": "Sleepy Cloud Bear",
+  "collection": "Fantasy Dreams",
+  "edition": "Boutique",
+  "file": "bears/041.png"
+ },
+ {
+  "id": 42,
+  "name": "Star Sorcerer Bear",
+  "collection": "Fantasy Dreams",
+  "edition": "Boutique",
+  "file": "bears/042.png"
+ },
+ {
+  "id": 43,
+  "name": "Dragon Friend Bear",
+  "collection": "Fantasy Dreams",
+  "edition": "Boutique",
+  "file": "bears/043.png"
+ },
+ {
+  "id": 44,
+  "name": "Potion Bear",
+  "collection": "Fantasy Dreams",
+  "edition": "Boutique",
+  "file": "bears/044.png"
+ },
+ {
+  "id": 45,
+  "name": "Celestial Jester Bear",
+  "collection": "Fantasy Dreams",
+  "edition": "Boutique",
+  "file": "bears/045.png"
+ },
+ {
+  "id": 46,
+  "name": "Dream Sailor Bear",
+  "collection": "Fantasy Dreams",
+  "edition": "Boutique",
+  "file": "bears/046.png"
+ },
+ {
+  "id": 47,
+  "name": "Castle Guard Bear",
+  "collection": "Fantasy Dreams",
+  "edition": "Boutique",
+  "file": "bears/047.png"
+ },
+ {
+  "id": 48,
+  "name": "Enchanted Harp Bear",
+  "collection": "Fantasy Dreams",
+  "edition": "Boutique",
+  "file": "bears/048.png"
+ },
+ {
+  "id": 49,
+  "name": "Seamstress Bear",
+  "collection": "Cozy Craft Shop",
+  "edition": "Boutique",
+  "file": "bears/049.png"
+ },
+ {
+  "id": 50,
+  "name": "Knitter Bear",
+  "collection": "Cozy Craft Shop",
+  "edition": "Boutique",
+  "file": "bears/050.png"
+ },
+ {
+  "id": 51,
+  "name": "Painter Bear",
+  "collection": "Cozy Craft Shop",
+  "edition": "Boutique",
+  "file": "bears/051.png"
+ },
+ {
+  "id": 52,
+  "name": "Candle Maker Bear",
+  "collection": "Cozy Craft Shop",
+  "edition": "Boutique",
+  "file": "bears/052.png"
+ },
+ {
+  "id": 53,
+  "name": "Bookseller Bear",
+  "collection": "Cozy Craft Shop",
+  "edition": "Boutique",
+  "file": "bears/053.png"
+ },
+ {
+  "id": 54,
+  "name": "Tea Shop Bear",
+  "collection": "Cozy Craft Shop",
+  "edition": "Boutique",
+  "file": "bears/054.png"
+ },
+ {
+  "id": 55,
+  "name": "Florist Bear",
+  "collection": "Cozy Craft Shop",
+  "edition": "Boutique",
+  "file": "bears/055.png"
+ },
+ {
+  "id": 56,
+  "name": "Baker Bear",
+  "collection": "Cozy Craft Shop",
+  "edition": "Boutique",
+  "file": "bears/056.png"
+ },
+ {
+  "id": 57,
+  "name": "Embroidery Bear",
+  "collection": "Cozy Craft Shop",
+  "edition": "Boutique",
+  "file": "bears/057.png"
+ },
+ {
+  "id": 58,
+  "name": "Crochet Bear",
+  "collection": "Cozy Craft Shop",
+  "edition": "Boutique",
+  "file": "bears/058.png"
+ },
+ {
+  "id": 59,
+  "name": "Pottery Bear",
+  "collection": "Cozy Craft Shop",
+  "edition": "Boutique",
+  "file": "bears/059.png"
+ },
+ {
+  "id": 60,
+  "name": "Tiny Market Bear",
+  "collection": "Cozy Craft Shop",
+  "edition": "Boutique",
+  "file": "bears/060.png"
+ },
+ {
+  "id": 61,
+  "name": "Mushroom Bear",
+  "collection": "Woodland Wonders",
+  "edition": "Boutique",
+  "file": "bears/061.png"
+ },
+ {
+  "id": 62,
+  "name": "Acorn Bear",
+  "collection": "Woodland Wonders",
+  "edition": "Boutique",
+  "file": "bears/062.png"
+ },
+ {
+  "id": 63,
+  "name": "Fox Friend Bear",
+  "collection": "Woodland Wonders",
+  "edition": "Boutique",
+  "file": "bears/063.png"
+ },
+ {
+  "id": 64,
+  "name": "Owl Bear",
+  "collection": "Woodland Wonders",
+  "edition": "Boutique",
+  "file": "bears/064.png"
+ },
+ {
+  "id": 65,
+  "name": "Forest Prince Bear",
+  "collection": "Woodland Wonders",
+  "edition": "Boutique",
+  "file": "bears/065.png"
+ },
+ {
+  "id": 66,
+  "name": "Berry Forager Bear",
+  "collection": "Woodland Wonders",
+  "edition": "Boutique",
+  "file": "bears/066.png"
+ },
+ {
+  "id": 67,
+  "name": "Pinecone Bear",
+  "collection": "Woodland Wonders",
+  "edition": "Boutique",
+  "file": "bears/067.png"
+ },
+ {
+  "id": 68,
+  "name": "Deer Friend Bear",
+  "collection": "Woodland Wonders",
+  "edition": "Boutique",
+  "file": "bears/068.png"
+ },
+ {
+  "id": 69,
+  "name": "Cottagecore Bear",
+  "collection": "Woodland Wonders",
+  "edition": "Boutique",
+  "file": "bears/069.png"
+ },
+ {
+  "id": 70,
+  "name": "Moonlit Forest Bear",
+  "collection": "Woodland Wonders",
+  "edition": "Boutique",
+  "file": "bears/070.png"
+ },
+ {
+  "id": 71,
+  "name": "Bee Hive Bear",
+  "collection": "Woodland Wonders",
+  "edition": "Boutique",
+  "file": "bears/071.png"
+ },
+ {
+  "id": 72,
+  "name": "Fern Explorer Bear",
+  "collection": "Woodland Wonders",
+  "edition": "Boutique",
+  "file": "bears/072.png"
+ },
+ {
+  "id": 73,
+  "name": "Beach Bear",
+  "collection": "Summer Adventures",
+  "edition": "Boutique",
+  "file": "bears/073.png"
+ },
+ {
+  "id": 74,
+  "name": "Lemonade Bear",
+  "collection": "Summer Adventures",
+  "edition": "Boutique",
+  "file": "bears/074.png"
+ },
+ {
+  "id": 75,
+  "name": "Seashell Bear",
+  "collection": "Summer Adventures",
+  "edition": "Boutique",
+  "file": "bears/075.png"
+ },
+ {
+  "id": 76,
+  "name": "Captain Bear",
+  "collection": "Summer Adventures",
+  "edition": "Boutique",
+  "file": "bears/076.png"
+ },
+ {
+  "id": 77,
+  "name": "Vacation Postcard Bear",
+  "collection": "Summer Adventures",
+  "edition": "Boutique",
+  "file": "bears/077.png"
+ },
+ {
+  "id": 78,
+  "name": "Camera Bear",
+  "collection": "Summer Adventures",
+  "edition": "Boutique",
+  "file": "bears/078.png"
+ },
+ {
+  "id": 79,
+  "name": "Roller Skate Bear",
+  "collection": "Summer Adventures",
+  "edition": "Boutique",
+  "file": "bears/079.png"
+ },
+ {
+  "id": 80,
+  "name": "Festival Bear",
+  "collection": "Summer Adventures",
+  "edition": "Boutique",
+  "file": "bears/080.png"
+ },
+ {
+  "id": 81,
+  "name": "Picnic Basket Bear",
+  "collection": "Summer Adventures",
+  "edition": "Boutique",
+  "file": "bears/081.png"
+ },
+ {
+  "id": 82,
+  "name": "Hot Air Balloon Bear",
+  "collection": "Summer Adventures",
+  "edition": "Boutique",
+  "file": "bears/082.png"
+ },
+ {
+  "id": 83,
+  "name": "Strawberry Soda Bear",
+  "collection": "Summer Adventures",
+  "edition": "Boutique",
+  "file": "bears/083.png"
+ },
+ {
+  "id": 84,
+  "name": "Pool Float Bear",
+  "collection": "Summer Adventures",
+  "edition": "Boutique",
+  "file": "bears/084.png"
+ },
+ {
+  "id": 85,
+  "name": "Pumpkin Bear",
+  "collection": "Autumn Magic",
+  "edition": "Boutique",
+  "file": "bears/085.png"
+ },
+ {
+  "id": 86,
+  "name": "Harvest Bear",
+  "collection": "Autumn Magic",
+  "edition": "Boutique",
+  "file": "bears/086.png"
+ },
+ {
+  "id": 87,
+  "name": "Maple Bear",
+  "collection": "Autumn Magic",
+  "edition": "Boutique",
+  "file": "bears/087.png"
+ },
+ {
+  "id": 88,
+  "name": "Bonfire Bear",
+  "collection": "Autumn Magic",
+  "edition": "Boutique",
+  "file": "bears/088.png"
+ },
+ {
+  "id": 89,
+  "name": "Apple Cider Bear",
+  "collection": "Autumn Magic",
+  "edition": "Boutique",
+  "file": "bears/089.png"
+ },
+ {
+  "id": 90,
+  "name": "Scarecrow Bear",
+  "collection": "Autumn Magic",
+  "edition": "Boutique",
+  "file": "bears/090.png"
+ },
+ {
+  "id": 91,
+  "name": "Chestnut Bear",
+  "collection": "Autumn Magic",
+  "edition": "Boutique",
+  "file": "bears/091.png"
+ },
+ {
+  "id": 92,
+  "name": "Witchy Harvest Bear",
+  "collection": "Autumn Magic",
+  "edition": "Boutique",
+  "file": "bears/092.png"
+ },
+ {
+  "id": 93,
+  "name": "Cranberry Bear",
+  "collection": "Autumn Magic",
+  "edition": "Boutique",
+  "file": "bears/093.png"
+ },
+ {
+  "id": 94,
+  "name": "Acorn Tea Bear",
+  "collection": "Autumn Magic",
+  "edition": "Boutique",
+  "file": "bears/094.png"
+ },
+ {
+  "id": 95,
+  "name": "Sleepy Sweater Bear",
+  "collection": "Autumn Magic",
+  "edition": "Boutique",
+  "file": "bears/095.png"
+ },
+ {
+  "id": 96,
+  "name": "Moonlit Harvest Bear",
+  "collection": "Autumn Magic",
+  "edition": "Boutique",
+  "file": "bears/096.png"
+ },
+ {
+  "id": 97,
+  "name": "Santa Bear",
+  "collection": "Winter Holidays",
+  "edition": "Boutique",
+  "file": "bears/097.png"
+ },
+ {
+  "id": 98,
+  "name": "Reindeer Bear",
+  "collection": "Winter Holidays",
+  "edition": "Boutique",
+  "file": "bears/098.png"
+ },
+ {
+  "id": 99,
+  "name": "Cocoa Bear",
+  "collection": "Winter Holidays",
+  "edition": "Boutique",
+  "file": "bears/099.png"
+ },
+ {
+  "id": 100,
+  "name": "Snow Angel Bear",
+  "collection": "Winter Holidays",
+  "edition": "Boutique",
+  "file": "bears/100.png"
+ },
+ {
+  "id": 101,
+  "name": "Nutcracker Bear",
+  "collection": "Winter Holidays",
+  "edition": "Boutique",
+  "file": "bears/101.png"
+ },
+ {
+  "id": 102,
+  "name": "Gingerbread Bear",
+  "collection": "Winter Holidays",
+  "edition": "Boutique",
+  "file": "bears/102.png"
+ },
+ {
+  "id": 103,
+  "name": "Ice Wizard Bear",
+  "collection": "Winter Holidays",
+  "edition": "Boutique",
+  "file": "bears/103.png"
+ },
+ {
+  "id": 104,
+  "name": "Mitten Bear",
+  "collection": "Winter Holidays",
+  "edition": "Boutique",
+  "file": "bears/104.png"
+ },
+ {
+  "id": 105,
+  "name": "Present Bear",
+  "collection": "Winter Holidays",
+  "edition": "Boutique",
+  "file": "bears/105.png"
+ },
+ {
+  "id": 106,
+  "name": "Caroler Bear",
+  "collection": "Winter Holidays",
+  "edition": "Boutique",
+  "file": "bears/106.png"
+ },
+ {
+  "id": 107,
+  "name": "Snowy Prince Bear",
+  "collection": "Winter Holidays",
+  "edition": "Boutique",
+  "file": "bears/107.png"
+ },
+ {
+  "id": 108,
+  "name": "Fireplace Bear",
+  "collection": "Winter Holidays",
+  "edition": "Boutique",
+  "file": "bears/108.png"
+ },
+ {
+  "id": 109,
+  "name": "Bouquet Bear",
+  "collection": "Rose Romance",
+  "edition": "Boutique",
+  "file": "bears/109.png"
+ },
+ {
+  "id": 110,
+  "name": "Sweetheart Bear",
+  "collection": "Rose Romance",
+  "edition": "Boutique",
+  "file": "bears/110.png"
+ },
+ {
+  "id": 111,
+  "name": "Cupid Bear",
+  "collection": "Rose Romance",
+  "edition": "Boutique",
+  "file": "bears/111.png"
+ },
+ {
+  "id": 112,
+  "name": "Tea Date Bear",
+  "collection": "Rose Romance",
+  "edition": "Boutique",
+  "file": "bears/112.png"
+ },
+ {
+  "id": 113,
+  "name": "Lace Letter Bear",
+  "collection": "Rose Romance",
+  "edition": "Boutique",
+  "file": "bears/113.png"
+ },
+ {
+  "id": 114,
+  "name": "Proposal Bear",
+  "collection": "Rose Romance",
+  "edition": "Boutique",
+  "file": "bears/114.png"
+ },
+ {
+  "id": 115,
+  "name": "Serenade Bear",
+  "collection": "Rose Romance",
+  "edition": "Boutique",
+  "file": "bears/115.png"
+ },
+ {
+  "id": 116,
+  "name": "Heart Locket Bear",
+  "collection": "Rose Romance",
+  "edition": "Boutique",
+  "file": "bears/116.png"
+ },
+ {
+  "id": 117,
+  "name": "Rose Garden Prince Bear",
+  "collection": "Rose Romance",
+  "edition": "Boutique",
+  "file": "bears/117.png"
+ },
+ {
+  "id": 118,
+  "name": "Valentine Chocolatier Bear",
+  "collection": "Rose Romance",
+  "edition": "Boutique",
+  "file": "bears/118.png"
+ },
+ {
+  "id": 119,
+  "name": "Moon Kiss Bear",
+  "collection": "Rose Romance",
+  "edition": "Boutique",
+  "file": "bears/119.png"
+ },
+ {
+  "id": 120,
+  "name": "Elegant Ballroom Bear",
+  "collection": "Rose Romance",
+  "edition": "Boutique",
+  "file": "bears/120.png"
+ },
+ {
+  "id": 121,
+  "name": "Gamer Bear",
+  "collection": "Urban Gamers",
+  "edition": "Adventure",
+  "file": "bears/121.png"
+ },
+ {
+  "id": 122,
+  "name": "Esports Bear",
+  "collection": "Urban Gamers",
+  "edition": "Adventure",
+  "file": "bears/122.png"
+ },
+ {
+  "id": 123,
+  "name": "Streetwear Bear",
+  "collection": "Urban Gamers",
+  "edition": "Adventure",
+  "file": "bears/123.png"
+ },
+ {
+  "id": 124,
+  "name": "Skate Bear",
+  "collection": "Urban Gamers",
+  "edition": "Adventure",
+  "file": "bears/124.png"
+ },
+ {
+  "id": 125,
+  "name": "Basketball Bear",
+  "collection": "Urban Gamers",
+  "edition": "Adventure",
+  "file": "bears/125.png"
+ },
+ {
+  "id": 126,
+  "name": "Soccer Bear",
+  "collection": "Urban Gamers",
+  "edition": "Adventure",
+  "file": "bears/126.png"
+ },
+ {
+  "id": 127,
+  "name": "Baseball Bear",
+  "collection": "Urban Gamers",
+  "edition": "Adventure",
+  "file": "bears/127.png"
+ },
+ {
+  "id": 128,
+  "name": "DJ Bear",
+  "collection": "Urban Gamers",
+  "edition": "Adventure",
+  "file": "bears/128.png"
+ },
+ {
+  "id": 129,
+  "name": "Graffiti Bear",
+  "collection": "Urban Gamers",
+  "edition": "Adventure",
+  "file": "bears/129.png"
+ },
+ {
+  "id": 130,
+  "name": "Tech Coder Bear",
+  "collection": "Urban Gamers",
+  "edition": "Adventure",
+  "file": "bears/130.png"
+ },
+ {
+  "id": 131,
+  "name": "Sneakerhead Bear",
+  "collection": "Urban Gamers",
+  "edition": "Adventure",
+  "file": "bears/131.png"
+ },
+ {
+  "id": 132,
+  "name": "Arcade Bear",
+  "collection": "Urban Gamers",
+  "edition": "Adventure",
+  "file": "bears/132.png"
+ },
+ {
+  "id": 133,
+  "name": "Knight Bear",
+  "collection": "Fantasy Heroes",
+  "edition": "Adventure",
+  "file": "bears/133.png"
+ },
+ {
+  "id": 134,
+  "name": "Samurai Bear",
+  "collection": "Fantasy Heroes",
+  "edition": "Adventure",
+  "file": "bears/134.png"
+ },
+ {
+  "id": 135,
+  "name": "Ninja Bear",
+  "collection": "Fantasy Heroes",
+  "edition": "Adventure",
+  "file": "bears/135.png"
+ },
+ {
+  "id": 136,
+  "name": "Wizard Bear",
+  "collection": "Fantasy Heroes",
+  "edition": "Adventure",
+  "file": "bears/136.png"
+ },
+ {
+  "id": 137,
+  "name": "Pirate Captain Bear",
+  "collection": "Fantasy Heroes",
+  "edition": "Adventure",
+  "file": "bears/137.png"
+ },
+ {
+  "id": 138,
+  "name": "Archer Bear",
+  "collection": "Fantasy Heroes",
+  "edition": "Adventure",
+  "file": "bears/138.png"
+ },
+ {
+  "id": 139,
+  "name": "Barbarian Bear",
+  "collection": "Fantasy Heroes",
+  "edition": "Adventure",
+  "file": "bears/139.png"
+ },
+ {
+  "id": 140,
+  "name": "Paladin Bear",
+  "collection": "Fantasy Heroes",
+  "edition": "Adventure",
+  "file": "bears/140.png"
+ },
+ {
+  "id": 141,
+  "name": "Rogue Bear",
+  "collection": "Fantasy Heroes",
+  "edition": "Adventure",
+  "file": "bears/141.png"
+ },
+ {
+  "id": 142,
+  "name": "Blacksmith Bear",
+  "collection": "Fantasy Heroes",
+  "edition": "Adventure",
+  "file": "bears/142.png"
+ },
+ {
+  "id": 143,
+  "name": "Dragon Tamer Bear",
+  "collection": "Fantasy Heroes",
+  "edition": "Adventure",
+  "file": "bears/143.png"
+ },
+ {
+  "id": 144,
+  "name": "Treasure Hunter Bear",
+  "collection": "Fantasy Heroes",
+  "edition": "Adventure",
+  "file": "bears/144.png"
+ },
+ {
+  "id": 145,
+  "name": "Football Quarterback Bear",
+  "collection": "Action Sports",
+  "edition": "Adventure",
+  "file": "bears/145.png"
+ },
+ {
+  "id": 146,
+  "name": "Boxer Bear",
+  "collection": "Action Sports",
+  "edition": "Adventure",
+  "file": "bears/146.png"
+ },
+ {
+  "id": 147,
+  "name": "Martial Arts Bear",
+  "collection": "Action Sports",
+  "edition": "Adventure",
+  "file": "bears/147.png"
+ },
+ {
+  "id": 148,
+  "name": "Wrestler Bear",
+  "collection": "Action Sports",
+  "edition": "Adventure",
+  "file": "bears/148.png"
+ },
+ {
+  "id": 149,
+  "name": "Golfer Bear",
+  "collection": "Action Sports",
+  "edition": "Adventure",
+  "file": "bears/149.png"
+ },
+ {
+  "id": 150,
+  "name": "Tennis Bear",
+  "collection": "Action Sports",
+  "edition": "Adventure",
+  "file": "bears/150.png"
+ },
+ {
+  "id": 151,
+  "name": "Surfer Bear",
+  "collection": "Action Sports",
+  "edition": "Adventure",
+  "file": "bears/151.png"
+ },
+ {
+  "id": 152,
+  "name": "Cyclist Bear",
+  "collection": "Action Sports",
+  "edition": "Adventure",
+  "file": "bears/152.png"
+ },
+ {
+  "id": 153,
+  "name": "Weightlifter Bear",
+  "collection": "Action Sports",
+  "edition": "Adventure",
+  "file": "bears/153.png"
+ },
+ {
+  "id": 154,
+  "name": "Runner Bear",
+  "collection": "Action Sports",
+  "edition": "Adventure",
+  "file": "bears/154.png"
+ },
+ {
+  "id": 155,
+  "name": "Snowboard Bear",
+  "collection": "Action Sports",
+  "edition": "Adventure",
+  "file": "bears/155.png"
+ },
+ {
+  "id": 156,
+  "name": "Skate Scooter Bear",
+  "collection": "Action Sports",
+  "edition": "Adventure",
+  "file": "bears/156.png"
+ },
+ {
+  "id": 157,
+  "name": "Explorer Bear",
+  "collection": "Outdoor Adventures",
+  "edition": "Adventure",
+  "file": "bears/157.png"
+ },
+ {
+  "id": 158,
+  "name": "Camper Bear",
+  "collection": "Outdoor Adventures",
+  "edition": "Adventure",
+  "file": "bears/158.png"
+ },
+ {
+  "id": 159,
+  "name": "Fisherman Bear",
+  "collection": "Outdoor Adventures",
+  "edition": "Adventure",
+  "file": "bears/159.png"
+ },
+ {
+  "id": 160,
+  "name": "Mountain Climber Bear",
+  "collection": "Outdoor Adventures",
+  "edition": "Adventure",
+  "file": "bears/160.png"
+ },
+ {
+  "id": 161,
+  "name": "Hiker Bear",
+  "collection": "Outdoor Adventures",
+  "edition": "Adventure",
+  "file": "bears/161.png"
+ },
+ {
+  "id": 162,
+  "name": "Ranger Bear",
+  "collection": "Outdoor Adventures",
+  "edition": "Adventure",
+  "file": "bears/162.png"
+ },
+ {
+  "id": 163,
+  "name": "Cowboy Bear",
+  "collection": "Outdoor Adventures",
+  "edition": "Adventure",
+  "file": "bears/163.png"
+ },
+ {
+  "id": 164,
+  "name": "Sheriff Bear",
+  "collection": "Outdoor Adventures",
+  "edition": "Adventure",
+  "file": "bears/164.png"
+ },
+ {
+  "id": 165,
+  "name": "Pilot Bear",
+  "collection": "Outdoor Adventures",
+  "edition": "Adventure",
+  "file": "bears/165.png"
+ },
+ {
+  "id": 166,
+  "name": "Scuba Diver Bear",
+  "collection": "Outdoor Adventures",
+  "edition": "Adventure",
+  "file": "bears/166.png"
+ },
+ {
+  "id": 167,
+  "name": "Paleontologist Bear",
+  "collection": "Outdoor Adventures",
+  "edition": "Adventure",
+  "file": "bears/167.png"
+ },
+ {
+  "id": 168,
+  "name": "Treasure Island Bear",
+  "collection": "Outdoor Adventures",
+  "edition": "Adventure",
+  "file": "bears/168.png"
+ },
+ {
+  "id": 169,
+  "name": "Astronaut Bear",
+  "collection": "Sci-Fi & Mecha",
+  "edition": "Adventure",
+  "file": "bears/169.png"
+ },
+ {
+  "id": 170,
+  "name": "Mecha Pilot Bear",
+  "collection": "Sci-Fi & Mecha",
+  "edition": "Adventure",
+  "file": "bears/170.png"
+ },
+ {
+  "id": 171,
+  "name": "Cyber Ninja Bear",
+  "collection": "Sci-Fi & Mecha",
+  "edition": "Adventure",
+  "file": "bears/171.png"
+ },
+ {
+  "id": 172,
+  "name": "Robot Engineer Bear",
+  "collection": "Sci-Fi & Mecha",
+  "edition": "Adventure",
+  "file": "bears/172.png"
+ },
+ {
+  "id": 173,
+  "name": "Space Marine Bear",
+  "collection": "Sci-Fi & Mecha",
+  "edition": "Adventure",
+  "file": "bears/173.png"
+ },
+ {
+  "id": 174,
+  "name": "Hologram Hacker Bear",
+  "collection": "Sci-Fi & Mecha",
+  "edition": "Adventure",
+  "file": "bears/174.png"
+ },
+ {
+  "id": 175,
+  "name": "Droid Companion Bear",
+  "collection": "Sci-Fi & Mecha",
+  "edition": "Adventure",
+  "file": "bears/175.png"
+ },
+ {
+  "id": 176,
+  "name": "Drone Operator Bear",
+  "collection": "Sci-Fi & Mecha",
+  "edition": "Adventure",
+  "file": "bears/176.png"
+ },
+ {
+  "id": 177,
+  "name": "Laser Knight Bear",
+  "collection": "Sci-Fi & Mecha",
+  "edition": "Adventure",
+  "file": "bears/177.png"
+ },
+ {
+  "id": 178,
+  "name": "Alien Hunter Bear",
+  "collection": "Sci-Fi & Mecha",
+  "edition": "Adventure",
+  "file": "bears/178.png"
+ },
+ {
+  "id": 179,
+  "name": "VR Bear",
+  "collection": "Sci-Fi & Mecha",
+  "edition": "Adventure",
+  "file": "bears/179.png"
+ },
+ {
+  "id": 180,
+  "name": "Rocket Racer Bear",
+  "collection": "Sci-Fi & Mecha",
+  "edition": "Adventure",
+  "file": "bears/180.png"
+ },
+ {
+  "id": 181,
+  "name": "Formula Racer Bear",
+  "collection": "Racing & Vehicles",
+  "edition": "Adventure",
+  "file": "bears/181.png"
+ },
+ {
+  "id": 182,
+  "name": "Motorbike Bear",
+  "collection": "Racing & Vehicles",
+  "edition": "Adventure",
+  "file": "bears/182.png"
+ },
+ {
+  "id": 183,
+  "name": "Drift Racer Bear",
+  "collection": "Racing & Vehicles",
+  "edition": "Adventure",
+  "file": "bears/183.png"
+ },
+ {
+  "id": 184,
+  "name": "Mechanic Bear",
+  "collection": "Racing & Vehicles",
+  "edition": "Adventure",
+  "file": "bears/184.png"
+ },
+ {
+  "id": 185,
+  "name": "Monster Truck Bear",
+  "collection": "Racing & Vehicles",
+  "edition": "Adventure",
+  "file": "bears/185.png"
+ },
+ {
+  "id": 186,
+  "name": "Trucker Bear",
+  "collection": "Racing & Vehicles",
+  "edition": "Adventure",
+  "file": "bears/186.png"
+ },
+ {
+  "id": 187,
+  "name": "Train Conductor Bear",
+  "collection": "Racing & Vehicles",
+  "edition": "Adventure",
+  "file": "bears/187.png"
+ },
+ {
+  "id": 188,
+  "name": "Sailor Captain Bear",
+  "collection": "Racing & Vehicles",
+  "edition": "Adventure",
+  "file": "bears/188.png"
+ },
+ {
+  "id": 189,
+  "name": "Aviator Bear",
+  "collection": "Racing & Vehicles",
+  "edition": "Adventure",
+  "file": "bears/189.png"
+ },
+ {
+  "id": 190,
+  "name": "Delivery Rider Bear",
+  "collection": "Racing & Vehicles",
+  "edition": "Adventure",
+  "file": "bears/190.png"
+ },
+ {
+  "id": 191,
+  "name": "Submarine Bear",
+  "collection": "Racing & Vehicles",
+  "edition": "Adventure",
+  "file": "bears/191.png"
+ },
+ {
+  "id": 192,
+  "name": "Space Racer Bear",
+  "collection": "Racing & Vehicles",
+  "edition": "Adventure",
+  "file": "bears/192.png"
+ },
+ {
+  "id": 193,
+  "name": "Rock Guitar Bear",
+  "collection": "Music & Creators",
+  "edition": "Adventure",
+  "file": "bears/193.png"
+ },
+ {
+  "id": 194,
+  "name": "Drummer Bear",
+  "collection": "Music & Creators",
+  "edition": "Adventure",
+  "file": "bears/194.png"
+ },
+ {
+  "id": 195,
+  "name": "Rapper Bear",
+  "collection": "Music & Creators",
+  "edition": "Adventure",
+  "file": "bears/195.png"
+ },
+ {
+  "id": 196,
+  "name": "Podcaster Bear",
+  "collection": "Music & Creators",
+  "edition": "Adventure",
+  "file": "bears/196.png"
+ },
+ {
+  "id": 197,
+  "name": "Photographer Bear",
+  "collection": "Music & Creators",
+  "edition": "Adventure",
+  "file": "bears/197.png"
+ },
+ {
+  "id": 198,
+  "name": "Filmmaker Bear",
+  "collection": "Music & Creators",
+  "edition": "Adventure",
+  "file": "bears/198.png"
+ },
+ {
+  "id": 199,
+  "name": "Barber Bear",
+  "collection": "Music & Creators",
+  "edition": "Adventure",
+  "file": "bears/199.png"
+ },
+ {
+  "id": 200,
+  "name": "Tattoo Artist Bear",
+  "collection": "Music & Creators",
+  "edition": "Adventure",
+  "file": "bears/200.png"
+ },
+ {
+  "id": 201,
+  "name": "Chess Bear",
+  "collection": "Music & Creators",
+  "edition": "Adventure",
+  "file": "bears/201.png"
+ },
+ {
+  "id": 202,
+  "name": "Pool Player Bear",
+  "collection": "Music & Creators",
+  "edition": "Adventure",
+  "file": "bears/202.png"
+ },
+ {
+  "id": 203,
+  "name": "Magician Bear",
+  "collection": "Music & Creators",
+  "edition": "Adventure",
+  "file": "bears/203.png"
+ },
+ {
+  "id": 204,
+  "name": "Chef Bear",
+  "collection": "Music & Creators",
+  "edition": "Adventure",
+  "file": "bears/204.png"
+ },
+ {
+  "id": 205,
+  "name": "Burger Bear",
+  "collection": "Foodie Bros",
+  "edition": "Adventure",
+  "file": "bears/205.png"
+ },
+ {
+  "id": 206,
+  "name": "Pizza Bear",
+  "collection": "Foodie Bros",
+  "edition": "Adventure",
+  "file": "bears/206.png"
+ },
+ {
+  "id": 207,
+  "name": "BBQ Pitmaster Bear",
+  "collection": "Foodie Bros",
+  "edition": "Adventure",
+  "file": "bears/207.png"
+ },
+ {
+  "id": 208,
+  "name": "Ramen Bear",
+  "collection": "Foodie Bros",
+  "edition": "Adventure",
+  "file": "bears/208.png"
+ },
+ {
+  "id": 209,
+  "name": "Sushi Master Bear",
+  "collection": "Foodie Bros",
+  "edition": "Adventure",
+  "file": "bears/209.png"
+ },
+ {
+  "id": 210,
+  "name": "Coffee Bro Bear",
+  "collection": "Foodie Bros",
+  "edition": "Adventure",
+  "file": "bears/210.png"
+ },
+ {
+  "id": 211,
+  "name": "Donut Shop Bear",
+  "collection": "Foodie Bros",
+  "edition": "Adventure",
+  "file": "bears/211.png"
+ },
+ {
+  "id": 212,
+  "name": "Taco Bear",
+  "collection": "Foodie Bros",
+  "edition": "Adventure",
+  "file": "bears/212.png"
+ },
+ {
+  "id": 213,
+  "name": "Gamer Snack Bear",
+  "collection": "Foodie Bros",
+  "edition": "Adventure",
+  "file": "bears/213.png"
+ },
+ {
+  "id": 214,
+  "name": "Pancake Bear",
+  "collection": "Foodie Bros",
+  "edition": "Adventure",
+  "file": "bears/214.png"
+ },
+ {
+  "id": 215,
+  "name": "Ice Cream Bear",
+  "collection": "Foodie Bros",
+  "edition": "Adventure",
+  "file": "bears/215.png"
+ },
+ {
+  "id": 216,
+  "name": "Boba Bro Bear",
+  "collection": "Foodie Bros",
+  "edition": "Adventure",
+  "file": "bears/216.png"
+ },
+ {
+  "id": 217,
+  "name": "Vampire Bear",
+  "collection": "Spooky & Winter",
+  "edition": "Adventure",
+  "file": "bears/217.png"
+ },
+ {
+  "id": 218,
+  "name": "Werewolf Bear",
+  "collection": "Spooky & Winter",
+  "edition": "Adventure",
+  "file": "bears/218.png"
+ },
+ {
+  "id": 219,
+  "name": "Pumpkin Hoodie Bear",
+  "collection": "Spooky & Winter",
+  "edition": "Adventure",
+  "file": "bears/219.png"
+ },
+ {
+  "id": 220,
+  "name": "Ghost Gamer Bear",
+  "collection": "Spooky & Winter",
+  "edition": "Adventure",
+  "file": "bears/220.png"
+ },
+ {
+  "id": 221,
+  "name": "Skeleton Rocker Bear",
+  "collection": "Spooky & Winter",
+  "edition": "Adventure",
+  "file": "bears/221.png"
+ },
+ {
+  "id": 222,
+  "name": "Monster Hunter Bear",
+  "collection": "Spooky & Winter",
+  "edition": "Adventure",
+  "file": "bears/222.png"
+ },
+ {
+  "id": 223,
+  "name": "Snowboard Winter Bear",
+  "collection": "Spooky & Winter",
+  "edition": "Adventure",
+  "file": "bears/223.png"
+ },
+ {
+  "id": 224,
+  "name": "Santa Streetwear Bear",
+  "collection": "Spooky & Winter",
+  "edition": "Adventure",
+  "file": "bears/224.png"
+ },
+ {
+  "id": 225,
+  "name": "Reindeer Hoodie Bear",
+  "collection": "Spooky & Winter",
+  "edition": "Adventure",
+  "file": "bears/225.png"
+ },
+ {
+  "id": 226,
+  "name": "Ice Wizard Bear",
+  "collection": "Spooky & Winter",
+  "edition": "Adventure",
+  "file": "bears/226.png"
+ },
+ {
+  "id": 227,
+  "name": "Hot Cocoa Winter Bear",
+  "collection": "Spooky & Winter",
+  "edition": "Adventure",
+  "file": "bears/227.png"
+ },
+ {
+  "id": 228,
+  "name": "Fireworks New Year Bear",
+  "collection": "Spooky & Winter",
+  "edition": "Adventure",
+  "file": "bears/228.png"
+ },
+ {
+  "id": 229,
+  "name": "Gentleman Bear",
+  "collection": "Gentlemen & Icons",
+  "edition": "Adventure",
+  "file": "bears/229.png"
+ },
+ {
+  "id": 230,
+  "name": "Detective Bear",
+  "collection": "Gentlemen & Icons",
+  "edition": "Adventure",
+  "file": "bears/230.png"
+ },
+ {
+  "id": 231,
+  "name": "Bodyguard Bear",
+  "collection": "Gentlemen & Icons",
+  "edition": "Adventure",
+  "file": "bears/231.png"
+ },
+ {
+  "id": 232,
+  "name": "Prince Bear",
+  "collection": "Gentlemen & Icons",
+  "edition": "Adventure",
+  "file": "bears/232.png"
+ },
+ {
+  "id": 233,
+  "name": "Casino Bear",
+  "collection": "Gentlemen & Icons",
+  "edition": "Adventure",
+  "file": "bears/233.png"
+ },
+ {
+  "id": 234,
+  "name": "Watch Collector Bear",
+  "collection": "Gentlemen & Icons",
+  "edition": "Adventure",
+  "file": "bears/234.png"
+ },
+ {
+  "id": 235,
+  "name": "Librarian Scholar Bear",
+  "collection": "Gentlemen & Icons",
+  "edition": "Adventure",
+  "file": "bears/235.png"
+ },
+ {
+  "id": 236,
+  "name": "Artist Painter Bear",
+  "collection": "Gentlemen & Icons",
+  "edition": "Adventure",
+  "file": "bears/236.png"
+ },
+ {
+  "id": 237,
+  "name": "Gamer Prince Bear",
+  "collection": "Gentlemen & Icons",
+  "edition": "Adventure",
+  "file": "bears/237.png"
+ },
+ {
+  "id": 238,
+  "name": "Firefighter Hero Bear",
+  "collection": "Gentlemen & Icons",
+  "edition": "Adventure",
+  "file": "bears/238.png"
+ },
+ {
+  "id": 239,
+  "name": "Police Officer Bear",
+  "collection": "Gentlemen & Icons",
+  "edition": "Adventure",
+  "file": "bears/239.png"
+ },
+ {
+  "id": 240,
+  "name": "Construction Bear",
+  "collection": "Gentlemen & Icons",
+  "edition": "Adventure",
+  "file": "bears/240.png"
+ }
 ]
